@@ -36,6 +36,8 @@ Use original, licensed or demonstrably redistributable sample media. Avoid perso
 
 Retain the raw captures, editable composition sources, export instructions and an asset manifest in the app's established marketing/release layout. Record build/source, device/OS, locale, feature, capture method, sample-content rights and export dimensions/hash. Keep private review media and credentials out of public Git. Use existing large-asset storage conventions rather than committing duplicate rendered videos.
 
+**Rounded corners are required on public App Store release artwork.** Round the corners of visible app captures, device frames and inset image panels within the composition. Apply this to every screenshot card, including reused cards, and to other eligible still artwork and preview poster designs where Apple permits framing. Export a full rectangular image with an opaque background at the required dimensions. Keep controls and essential text clear of the corner mask. Inspect all platforms and localizations at full size and at thumbnail size before submission. Preserve raw captures and private App Review evidence as recorded.
+
 ## 4. Video and visual tooling
 
 Load Impeccable and Hallmark for screenshot/marketing design and copy review; preserve the established app identity. For video production load Hyperframes and its required render workflow. Native capture comes first; use the owner's approved background capture tools. If a necessary tool is unavailable, report it instead of inventing a capture or silently switching to a personal screen session. Keep these tools outside app runtime dependencies.
@@ -118,7 +120,7 @@ Audience / core outcome / feature-to-evidence coverage and limitations:
 Locales / name / subtitle / keywords / category / description / promo / What's New:
 Screenshot story (order, benefit, real capture, build/device/OS, locale, rights):
 Previews and creative assets (separate types, editable source, eligibility):
-Export dimensions/format/hash / rendered review / upload IDs and processing:
+Export dimensions/format/hash / rounded corners checked in all still artwork / rendered review / upload IDs and processing:
 App Store Connect fields and assets complete / declarations and URLs checked:
 Private physical-device review demo and reviewer steps, if requested:
 PPO / CPP / analytics / reviews / events / featuring: choice and reason:

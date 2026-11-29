@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "policyVersion": 21,
+  "policyVersion": 22,
   "files": {
     "AGENT_DEVELOPMENT.md": {
       "path": "docs/AGENT_DEVELOPMENT.md",
@@ -16,7 +16,7 @@
     },
     "APP_STORE_PLAYBOOK.md": {
       "path": "docs/APP_STORE_PLAYBOOK.md",
-      "sha256": "53ce49d87953a1ccb897e052a05cab8a818529e9ad2c3da3a7b516e8de0e2690"
+      "sha256": "c4923074bd656c066a2364bb78022834893febc032256cc292adc9a33847cd8f"
     },
     "TREND_RESEARCH.md": {
       "path": "docs/TREND_RESEARCH.md",
