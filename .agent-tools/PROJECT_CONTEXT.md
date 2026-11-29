@@ -29,3 +29,8 @@ The tool map includes Gitleaks and error-only Ruff checks in Mac Development
 Tools. dot-agent-toolsuite records safe outcomes and verified source provenance.
 Shared policy updates refresh that journal at task completion through its
 explicit scripts; unsupported calls and pending publication remain visible gaps.
+
+Web discovery and concept design tools are routed through
+[TOOL_CATALOG.md](../docs/TOOL_CATALOG.md). The toolsuite records browser and
+public-site checks. Stitch output remains a design input subject to the kit's
+product identity and platform checks.
