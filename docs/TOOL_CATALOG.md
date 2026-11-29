@@ -134,3 +134,19 @@ The [toolsuite catalog](https://github.com/Somamill/dot-agent-toolsuite)
 tracks setup and current check coverage. These development tools are not app
 dependencies. Keep unattended maintenance scoped to the installed tools and
 leave GitHub Actions and the shared validation poller off.
+
+## Store compliance preflight
+
+Use the [App Store Compliance playbook](https://github.com/mjmirza/app-store-compliance)
+for an additional local scan before Apple App Store or Google Play submissions
+and after a review rejection. Start with the dot. release playbook and the
+target repository's release instructions. Run `app-store-compliance <project-directory>`
+when the launcher is installed, or run the upstream guard with the project
+directory as its sole argument from a reviewed checkout.
+
+Review findings and check which platforms the scan actually covered. Confirm
+applicable findings against the current first-party store rules, selected
+binary, native test evidence, and account or listing state. For a Mac-only
+target, verify platform coverage and complete the native and Store checks
+directly. Keep the scanner outside app builds and run it locally with Actions
+off. Submission follows the existing release authorization.

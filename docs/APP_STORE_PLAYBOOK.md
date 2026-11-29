@@ -12,6 +12,8 @@ Follow the [app version and Git naming rules](AGENT_DEVELOPMENT.md#app-version-a
 
 Keep app versions and release timing independent. Align suite typography, spacing, semantic colors, tone and release terminology through the adopted dot. kit; retain read.'s reading identity, sovo.'s listening identity and Immersed.'s learning identity. Do not rename bundle IDs, URL schemes or data locations. Never delay a necessary safety/bug fix solely to synchronize campaigns.
 
+Before an iOS submission or resubmission, run the [App Store Compliance preflight](TOOL_CATALOG.md#store-compliance-preflight) on the release checkout when available. Confirm applicable findings against Apple's current requirements, the selected build, and App Store Connect. Keep native review evidence and owner authorization in the release process.
+
 ## 2. Three different public asset types
 
 | Asset | Purpose | Required evidence |

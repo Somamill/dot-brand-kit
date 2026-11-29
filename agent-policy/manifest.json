@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "policyVersion": 23,
+  "policyVersion": 24,
   "files": {
     "AGENT_DEVELOPMENT.md": {
       "path": "docs/AGENT_DEVELOPMENT.md",
@@ -8,7 +8,7 @@
     },
     "TOOL_CATALOG.md": {
       "path": "docs/TOOL_CATALOG.md",
-      "sha256": "63e7a3f3102d3169a0cb85554ff210e7a996b3a3d65619ebc3c032122bac00e3"
+      "sha256": "f50c3be268bfb0882ca39c13d1eee4a4455d88677e9132bf7d28327467851b7a"
     },
     "LOCALIZATION.md": {
       "path": "docs/LOCALIZATION.md",
@@ -16,7 +16,7 @@
     },
     "APP_STORE_PLAYBOOK.md": {
       "path": "docs/APP_STORE_PLAYBOOK.md",
-      "sha256": "c4923074bd656c066a2364bb78022834893febc032256cc292adc9a33847cd8f"
+      "sha256": "a4c3fbfcf25c6af71b19cb15f219961504103eab0c5fd86ab189ef6525d22286"
     },
     "TREND_RESEARCH.md": {
       "path": "docs/TREND_RESEARCH.md",

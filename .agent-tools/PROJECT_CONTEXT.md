@@ -34,3 +34,7 @@ Web discovery and concept design tools are routed through
 [TOOL_CATALOG.md](../docs/TOOL_CATALOG.md). The toolsuite records browser and
 public-site checks. Stitch output remains a design input subject to the kit's
 product identity and platform checks.
+
+Release preflight can use the App Store Compliance scanner where its platform
+coverage applies. The release playbook still governs native evidence and
+submission.
