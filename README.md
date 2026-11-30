@@ -1,5 +1,11 @@
 # dot.
 
+Versioned dot. design system, design tokens, accessibility and localization standards, and a public catalogue of the dot. apps.
+
+[App catalogue](CATALOGUE.md) · [Apple and Android standards](docs/CROSS_PLATFORM_STANDARD.md)
+
+**Documentation:** English · [日本語](OVERVIEW.ja.md) · [Deutsch](OVERVIEW.de.md)
+
 [![Catalogue: Open](https://img.shields.io/badge/Catalogue-Open-26374D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Somamill/dot-brand-kit/blob/main/CATALOGUE.md) [![Reddit: dot. apps](https://img.shields.io/badge/Reddit-dot.%20apps-AD3000?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/dot-app/)
 
 [Catalogue](https://github.com/Somamill/dot-brand-kit/blob/main/CATALOGUE.md) | [Reddit](https://www.reddit.com/user/dot-app/) | [Contact](#contact)
