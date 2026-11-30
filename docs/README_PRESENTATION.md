@@ -44,3 +44,12 @@ Use the individual [GitHub](../foundation/social/github.png), [Reddit](../founda
 ![dot. Reddit banner with the centered wordmark and product accents](../foundation/social/reddit/banner.png)
 
 For additional dot. social profiles, check the platform’s current artwork constraints and adapt the crop from the kit. Preview the avatar at small sizes and check the banner in narrow and wide layouts. After publishing, reload the profile and check both images and social links. Keep approved platform exports here for future use.
+
+## Discovery, localization and visibility
+
+- Put the product name, user task and platform in the title or opening description. Add accurate GitHub About descriptions and a small set of relevant topics. Use descriptive internal links to install, documentation, releases and support. Keep the same names across the profile, catalogue, store listings and public support.
+- On open-source projects, make the supported install path, license, maintenance status and contribution path easy to find. On support repositories, lead with the app's purpose, platform, privacy and support routes. Keep private source and internal links out of public navigation. Use a public store, support page or release destination when appropriate.
+- Publish meaningful translations as separate linked pages, with a visible language switch and links back. Update translations when the public facts change. Keep README language, app interface language, store locale and dictionary content distinct. For owned websites, use stable language URLs and reciprocal hreflang when appropriate. GitHub Markdown uses visible links for navigation.
+- Before release or a major rename, verify public links without logging in and check actual store or build evidence for platform and language claims. Recheck screenshots, captions, alternative text, release links and dependency names. Keep GitHub Actions disabled. Search inclusion and ranking should be checked in the relevant search tool when needed.
+
+[GitHub README guidance](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes) · [GitHub topics](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics) · [Google multilingual sites](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites)
