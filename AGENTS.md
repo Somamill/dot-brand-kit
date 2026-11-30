@@ -1,3 +1,7 @@
+## Product flow and retention
+
+Use the [product flow, character and retention guide](docs/PRODUCT_FLOW.md) for onboarding, repeat use, distinctive interactions and upgrade placement.
+
 ## Cross-platform product requirements
 
 Use the [Apple and Android product standard](docs/CROSS_PLATFORM_STANDARD.md) for platform ports and changes to design, identity, localization, accessibility and sync.
