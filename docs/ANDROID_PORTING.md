@@ -2,6 +2,14 @@
 
 Keep an independent Android application ID, Store listing, build number and release schedule for each edition. Use the product registry for name, icon and accent. Apply the shared [twelve-language baseline](LOCALIZATION.md) to interface and listing copy. Follow Android's system and per-app language settings and verify Arabic RTL. Keep dictionary and user content languages independent. Use Android-native navigation, focus and accessibility behavior.
 
+## Android visual language
+
+Use [Material 3](https://developer.android.com/develop/ui/compose/designsystems/material3) as the Android baseline. Keep the dot. product icon, brand accent, semantic colors and interaction intent. Use Material 3 components in Compose and equivalent Android components or patterns in shared mobile code.
+
+- Use app bars, icon buttons, switches, sheets and ripples with Android behavior. Give icon-only controls accessible names and adequate touch targets. Adapt navigation to the available width, with a navigation bar on phones and a rail where it suits tablets or foldables.
+- Keep each app's own accent as the default. If the app offers Google's wallpaper-based dynamic color, make it optional and check light, dark, contrast and selected states.
+- Use Material 3 Expressive shapes and motion where they clarify state or feedback. Respect reduced motion and use restrained, high-contrast effects on e-ink. Keep Liquid Glass in the Apple editions.
+
 | Product | Port route | First acceptance milestone |
 | --- | --- | --- |
 | dict. | Kotlin / Compose with Kotoba Atlas | Offline lookup and saved words |
