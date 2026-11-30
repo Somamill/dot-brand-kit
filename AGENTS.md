@@ -1,3 +1,7 @@
+## Cross-platform product requirements
+
+Use the [Apple and Android product standard](docs/CROSS_PLATFORM_STANDARD.md) for platform ports and changes to design, identity, localization, accessibility and sync.
+
 <!-- required-agent-tools:start -->
 ## Required design and video tools
 
