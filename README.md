@@ -1,5 +1,11 @@
 # dot.
 
+Versioned dot. design system, design tokens, accessibility and localization standards, and a public catalogue of the dot. apps.
+
+[App catalogue](CATALOGUE.md) · [Apple and Android standards](docs/CROSS_PLATFORM_STANDARD.md)
+
+**Documentation:** English · [日本語](OVERVIEW.ja.md) · [Deutsch](OVERVIEW.de.md)
+
 [![Catalogue: Open](https://img.shields.io/badge/Catalogue-Open-26374D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Somamill/dot-brand-kit/blob/main/CATALOGUE.md) [![Reddit: dot. apps](https://img.shields.io/badge/Reddit-dot.%20apps-AD3000?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/dot-app/)
 
 [Catalogue](https://github.com/Somamill/dot-brand-kit/blob/main/CATALOGUE.md) | [Reddit](https://www.reddit.com/user/dot-app/) | [Contact](#contact)
@@ -34,7 +40,7 @@ Use the [App Store playbook](docs/APP_STORE_PLAYBOOK.md) before Store metadata, 
 
 ## Shared Mac tooling
 
-Build and release tooling is owned by [Mac Development Tools](https://github.com/Somamill/mac-development-tools). Each project configures its own jobs. Membership and brand validation are configured at the product level.
+Build and release tooling is maintained separately. The [Agent Toolsuite workflow guides](https://github.com/Somamill/dot-agent-toolsuite) explain the public development workflows. Each project configures its own jobs. Membership and brand validation are configured at the product level.
 
 ## Social artwork and README presentation
 
