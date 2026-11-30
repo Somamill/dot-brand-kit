@@ -40,7 +40,7 @@ Use the [App Store playbook](docs/APP_STORE_PLAYBOOK.md) before Store metadata, 
 
 ## Shared Mac tooling
 
-Build and release tooling is owned by [Mac Development Tools](https://github.com/Somamill/mac-development-tools). Each project configures its own jobs. Membership and brand validation are configured at the product level.
+Build and release tooling is maintained separately. The [Agent Toolsuite workflow guides](https://github.com/Somamill/dot-agent-toolsuite) explain the public development workflows. Each project configures its own jobs. Membership and brand validation are configured at the product level.
 
 ## Social artwork and README presentation
 
