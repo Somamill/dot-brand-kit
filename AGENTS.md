@@ -1,3 +1,7 @@
+## Suite roadmap
+
+Use the [suite roadmap](docs/ROADMAP.md) to sequence app improvements, paid features and the test-only ads pilot. Check the relevant app's `PRODUCT_FLOW.md` and current pull requests before implementation.
+
 ## Product flow and retention
 
 Use the [product flow, character and retention guide](docs/PRODUCT_FLOW.md) for onboarding, repeat use, distinctive interactions and upgrade placement.
