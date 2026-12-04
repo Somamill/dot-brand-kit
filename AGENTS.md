@@ -45,3 +45,7 @@ commands. Record observed tool outcomes through the supported wrapper or explici
 allowlisted receipt path. Never upload raw logs, arguments, credentials, private
 code or personal paths. Report pending publication or missing instrumentation.
 No Actions workflow, webhook, additional credential scope or poller is authorized.
+
+## Android development
+
+Use the Android standard for registered products with an Android edition. [Android guide](docs/ANDROID_PORTING.md)
