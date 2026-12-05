@@ -18,7 +18,9 @@
     "dark": "#11281B"
   },
   "publicLinks": {
-    "App Store": "https://apps.apple.com/us/app/immersed-learn-japanese/id6834110293",
-    "Immersed. for Mac": "https://github.com/Somamill/immersed-community"
-  }
+    "App Store": "https://apps.apple.com/app/id6834110293",
+    "Immersed. community edition": "https://github.com/Somamill/immersed-community"
+  },
+  "displayIcon": "products/icons/narai.webp",
+  "summary": "Japanese study through video and subtitles"
 }

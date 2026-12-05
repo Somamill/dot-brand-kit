@@ -13,5 +13,7 @@
   ],
   "publicLinks": {
     "Support": "https://github.com/Somamill/aki-support"
-  }
+  },
+  "displayIcon": "products/icons/aki.webp",
+  "summary": "Storage review for Mac"
 }

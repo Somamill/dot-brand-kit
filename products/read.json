@@ -14,6 +14,9 @@
     "macos"
   ],
   "publicLinks": {
-    "App Store": "https://apps.apple.com/us/app/read-books-highlights/id6834109889"
-  }
+    "App Store": "https://apps.apple.com/app/id6834109889",
+    "Support": "https://github.com/Somamill/Somamill/blob/main/support/read/SUPPORT.md"
+  },
+  "displayIcon": "products/icons/yomiba.webp",
+  "summary": "Books, saved articles and highlights"
 }

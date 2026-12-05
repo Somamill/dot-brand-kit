@@ -11,9 +11,14 @@
   "platforms": [
     "ios",
     "ipados",
-    "macos"
+    "macos",
+    "android"
   ],
   "publicLinks": {
-    "App Store": "https://apps.apple.com/us/app/sovo/id6834434329"
-  }
+    "Apple App Store": "https://apps.apple.com/app/id6834434329",
+    "Android and BOOX": "https://github.com/Somamill/sovo-android",
+    "Apple support": "https://github.com/Somamill/sovo-support"
+  },
+  "displayIcon": "products/icons/sovo.webp",
+  "summary": "Audiobook player for local libraries"
 }

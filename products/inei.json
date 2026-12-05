@@ -17,6 +17,9 @@
     "ipados"
   ],
   "publicLinks": {
-    "Feedback": "mailto:max@miller-max.com"
-  }
+    "App Store": "https://apps.apple.com/app/id6837803235",
+    "Support and privacy": "https://github.com/Somamill/inei-support"
+  },
+  "displayIcon": "products/icons/inei.webp",
+  "summary": "Camera and photo editor for iPhone and iPad"
 }

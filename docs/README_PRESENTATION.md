@@ -53,3 +53,18 @@ For additional dot. social profiles, check the platform’s current artwork cons
 - Before release or a major rename, verify public links without logging in and check actual store or build evidence for platform and language claims. Recheck screenshots, captions, alternative text, release links and dependency names. Keep GitHub Actions disabled. Search inclusion and ranking should be checked in the relevant search tool when needed.
 
 [GitHub README guidance](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes) · [GitHub topics](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics) · [Google multilingual sites](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites)
+
+
+## Product icons
+
+Use the registry’s `displayIcon` for public catalogue, profile and support
+pages. These display exports come from app-owned artwork. Source paths and
+Git blob IDs are listed in [the icon register](../products/icons/sources.json).
+The legacy `mark` field supports older design-system consumers.
+
+When a launcher icon changes, update the display export from the reviewed
+native artwork and verify the same symbol across the portfolio, support pages
+and the app’s platform editions. Run `python3 scripts/foundation.py` to
+regenerate the registry and catalogue. Use the native asset pipelines for
+launcher assets and retain platform-specific masks, sizing and variants.
+Independent projects keep their own artwork.
