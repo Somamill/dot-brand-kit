@@ -1,0 +1,37 @@
+{
+  "aki": {
+    "repository": "Somamill/dot-aki",
+    "path": "Resources/Assets.xcassets/AppIcon.appiconset/icon-512@2x.png",
+    "blob": "7e315c831bbda1de70d2f9d76c0d21894a362a41"
+  },
+  "dict": {
+    "repository": "Somamill/dict",
+    "path": "App/Assets.xcassets/AppIcon.appiconset/AppIcon-iOS.png",
+    "blob": "caf75a06083fa9ed51239cfac093c390c6d875af"
+  },
+  "inei": {
+    "repository": "Somamill/inei",
+    "path": "App/Assets.xcassets/AppIcon.appiconset/inei.png",
+    "blob": "0894d21e5cdf9adeb698405e240faddba96d3142"
+  },
+  "narai": {
+    "repository": "Somamill/narai",
+    "path": "assets/icon.png",
+    "blob": "a593d696db18384c6c155a8f22d63599df189d0e"
+  },
+  "sovo": {
+    "repository": "Somamill/sovo",
+    "path": "ios/Listen/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+    "blob": "a9d38b9774a141cb3e44f7c084877ea4c42ea8ed"
+  },
+  "yomiba": {
+    "repository": "Somamill/yomiba",
+    "path": "Apps/iPhone/assets/read-icon.png",
+    "blob": "97f1b2de16ff02f7c683d172bc0a14002e7c8bda"
+  },
+  "kotoba-atlas": {
+    "repository": "Somamill/kotoba-atlas",
+    "path": "docs/media/atlas-icon.svg",
+    "blob": "a2d4d13c98bcf023ddcfb8766686d8d0a69c42b6"
+  }
+}

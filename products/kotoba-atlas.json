@@ -3,5 +3,7 @@
   "repository": "Somamill/kotoba-atlas",
   "scope": ".",
   "kind": "data",
-  "mark": "products/kotoba-atlas.svg"
+  "mark": "products/kotoba-atlas.svg",
+  "displayIcon": "products/icons/kotoba-atlas.webp",
+  "summary": "Japanese dictionary data"
 }

@@ -13,6 +13,8 @@
     "dark": "#FF7584"
   },
   "publicLinks": {
-    "Support": "https://github.com/Somamill/Somamill/blob/main/support/dict/SUPPORT.md"
-  }
+    "Support and privacy": "https://github.com/Somamill/dict-support"
+  },
+  "displayIcon": "products/icons/dict.webp",
+  "summary": "Offline Japanese dictionary"
 }

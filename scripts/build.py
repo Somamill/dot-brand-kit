@@ -32,8 +32,9 @@ for theme in ['light', 'dark']:
 policy_files = ('AGENT_DEVELOPMENT.md', 'TOOL_CATALOG.md', 'LOCALIZATION.md',
                 'APP_STORE_PLAYBOOK.md', 'TREND_RESEARCH.md', 'LANGUAGES.json')
 repo = root.parent
-manifest = {'schemaVersion': 1, 'policyVersion': 24, 'files': {
+manifest_path = repo / 'agent-policy/manifest.json'
+policy_version = json.loads(manifest_path.read_text())['policyVersion']
+manifest = {'schemaVersion': 1, 'policyVersion': policy_version, 'files': {
     name: {'path': 'docs/' + name, 'sha256': hashlib.sha256((repo / 'docs' / name).read_bytes()).hexdigest()}
     for name in policy_files}}
-(repo / 'agent-policy').mkdir(exist_ok=True)
-(repo / 'agent-policy/manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')
+manifest_path.write_text(json.dumps(manifest, indent=2) + '\n')

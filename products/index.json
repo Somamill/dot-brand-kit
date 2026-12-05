@@ -14,7 +14,9 @@
     ],
     "publicLinks": {
       "Support": "https://github.com/Somamill/aki-support"
-    }
+    },
+    "displayIcon": "products/icons/aki.webp",
+    "summary": "Storage review for Mac"
   },
   "dict": {
     "name": "dict.",
@@ -31,8 +33,10 @@
       "dark": "#FF7584"
     },
     "publicLinks": {
-      "Support": "https://github.com/Somamill/Somamill/blob/main/support/dict/SUPPORT.md"
-    }
+      "Support and privacy": "https://github.com/Somamill/dict-support"
+    },
+    "displayIcon": "products/icons/dict.webp",
+    "summary": "Offline Japanese dictionary"
   },
   "immersed": {
     "name": "narai.",
@@ -54,9 +58,11 @@
       "dark": "#11281B"
     },
     "publicLinks": {
-      "App Store": "https://apps.apple.com/us/app/immersed-learn-japanese/id6834110293",
-      "Immersed. for Mac": "https://github.com/Somamill/immersed-community"
-    }
+      "App Store": "https://apps.apple.com/app/id6834110293",
+      "Immersed. community edition": "https://github.com/Somamill/immersed-community"
+    },
+    "displayIcon": "products/icons/narai.webp",
+    "summary": "Japanese study through video and subtitles"
   },
   "inei": {
     "name": "inei.",
@@ -77,15 +83,20 @@
       "ipados"
     ],
     "publicLinks": {
-      "Feedback": "mailto:max@miller-max.com"
-    }
+      "App Store": "https://apps.apple.com/app/id6837803235",
+      "Support and privacy": "https://github.com/Somamill/inei-support"
+    },
+    "displayIcon": "products/icons/inei.webp",
+    "summary": "Camera and photo editor for iPhone and iPad"
   },
   "kotoba-atlas": {
     "name": "Kotoba Atlas",
     "repository": "Somamill/kotoba-atlas",
     "scope": ".",
     "kind": "data",
-    "mark": "products/kotoba-atlas.svg"
+    "mark": "products/kotoba-atlas.svg",
+    "displayIcon": "products/icons/kotoba-atlas.webp",
+    "summary": "Japanese dictionary data"
   },
   "read": {
     "name": "yomiba.",
@@ -103,8 +114,11 @@
       "macos"
     ],
     "publicLinks": {
-      "App Store": "https://apps.apple.com/us/app/read-books-highlights/id6834109889"
-    }
+      "App Store": "https://apps.apple.com/app/id6834109889",
+      "Support": "https://github.com/Somamill/Somamill/blob/main/support/read/SUPPORT.md"
+    },
+    "displayIcon": "products/icons/yomiba.webp",
+    "summary": "Books, saved articles and highlights"
   },
   "sovo": {
     "name": "sovo.",
@@ -119,10 +133,15 @@
     "platforms": [
       "ios",
       "ipados",
-      "macos"
+      "macos",
+      "android"
     ],
     "publicLinks": {
-      "App Store": "https://apps.apple.com/us/app/sovo/id6834434329"
-    }
+      "Apple App Store": "https://apps.apple.com/app/id6834434329",
+      "Android and BOOX": "https://github.com/Somamill/sovo-android",
+      "Apple support": "https://github.com/Somamill/sovo-support"
+    },
+    "displayIcon": "products/icons/sovo.webp",
+    "summary": "Audiobook player for local libraries"
   }
 }

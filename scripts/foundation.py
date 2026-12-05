@@ -25,6 +25,10 @@ for path in sorted((root / 'products').glob('*.json')):
     if 'mark' in product and (product['mark'] != f'products/{path.stem}.svg'
                               or not (root / product['mark']).is_file()):
         raise ValueError(f'Invalid mark in {path.name}')
+    icon = product.get('displayIcon')
+    if icon is not None and (not re.fullmatch(r'products/icons/[a-z0-9-]+\.webp', icon)
+                             or not (root / icon).is_file()):
+        raise ValueError(f'Invalid display icon in {path.name}')
     registry[path.stem] = product
 
 css = ['/* Generated from foundation/tokens.json. */']
@@ -49,21 +53,25 @@ for key, value in tokens['spacing'].items():
 for key, value in tokens['radius'].items():
     swift.append(f'    public static let radius{key.title()}: Double = {value}')
 swift += [f"    public static let minimumTarget: Double = {tokens['interaction']['minTarget']}", '}']
-catalogue = ['# dot. catalogue', '', 'A quieter way to read, listen, and learn.', '']
+catalogue = ['# dot. catalogue', '', 'Apps for reading, listening, Japanese study, photography and Mac storage.', '',
+             '| App | Find it |', '| --- | --- |']
 for product in registry.values():
-    if 'publicLinks' in product:
-        links = ' · '.join(f'[{label}]({url})' for label, url in product['publicLinks'].items())
-        catalogue.append(f"- {product['name']} · {links}")
-        continue
-
-    suffix = ' · Dictionary data' if product['kind'] == 'data' else ''
-    url = 'https://github.com/' + product['repository']
-    if product['scope'] != '.':
-        url += '/tree/main/' + product['scope']
-    mark = product.get('mark')
-    icon = f'<img src="{mark}" width="24" height="24" alt=""> ' if mark else ''
-    catalogue.append(f"- {icon}[{product['name']}]({url}){suffix}")
-catalogue += ['', '[App support and privacy policies](https://github.com/Somamill/Somamill/tree/main/support)']
+    name = product['name']
+    summary = product.get('summary', '')
+    icon = product.get('displayIcon', product.get('mark'))
+    image = f'<img src="{icon}" width="24" height="24" alt=""> ' if icon else ''
+    links = product.get('publicLinks')
+    if links is None:
+        url = 'https://github.com/' + product['repository']
+        if product['scope'] != '.':
+            url += '/tree/main/' + product['scope']
+        links = {'Repository': url}
+    destinations = ' · '.join(f'[{label}]({url})' for label, url in links.items())
+    catalogue.append(f"| {image}**{name}** {summary} | {destinations} |")
+catalogue += ['', "[Max’s portfolio](https://github.com/Somamill) also lists his independent projects.", '',
+              '[Support and privacy directory](https://github.com/Somamill/Somamill/tree/main/support) · '
+              '[日本語](https://github.com/Somamill/Somamill/blob/main/README.ja.md) · '
+              '[Deutsch](https://github.com/Somamill/Somamill/blob/main/README.de.md)']
 outputs = {
     'foundation/tokens.css': '\n'.join(css) + '\n',
     'Sources/DotFoundation/DotMetrics.swift': '\n'.join(swift) + '\n',
