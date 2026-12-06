@@ -4,13 +4,13 @@ Updated 6 December 2026. This is the shared delivery order. Each app keeps its o
 
 ## Now — improve the first useful task
 
-| App | Next deliverable | Evidence before release |
+| App | Current status or next deliverable | Evidence still needed |
 | --- | --- | --- |
-| **inei.** | Verify reversible geometry and batch recovery. Then evaluate preset strength. | Measure cold preview and peak memory for a still and a RAW on the same device. Compare the saved render with the preview and revert to the original. |
-| **sovo.** | Reconcile Apple library recovery and Android playback candidates. | Import an M4B, seek, interrupt and relaunch. Check chapter, position and one playable copy. Compare idle wakeups on Android and save cost for 100 and 1,000 books on Apple. |
+| **inei.** | A synthetic batch recovered after relaunch on iPhone 14. All six simulator PhotoKit tests passed, including draft recovery after an external edit. | On hardware, compare preview and export, revert to the original and repeat with an iCloud-only photo. Measure cold preview and peak memory for a still and a RAW. |
+| **sovo.** | A fresh process resumed the imported M4B in chapter two on iPhone 14. The stale-selection regression also passed on Mac Catalyst. | Check lock-screen controls and cloud retries on Apple, then run the Android playback and idle-wakeup checks. Compare Apple save cost for 100 and 1,000 books. |
 | **narai.** | Reconcile the sample-scene and offline study candidate. | Play the café clip offline, save a word, seek during lookup and resume at the correct cue. Repeat after an interrupted Android pack download. |
 | **yomiba.** | Preserve the reader’s place through reflow, backgrounding and a deliberate rewind. | Reopen at the same passage and highlight on Apple. Repeat with the Android/BOOX candidate after sleep and restored file access. |
-| **dict.** | Reconcile overlapping multilingual and offline recovery work. | Interrupt a pack install, look up a word offline, detect the actual fallback language and retry. Measure iPhone disk writes during lookup and idle. |
+| **dict.** | All 10 Atlas contract tests passed on iPhone 14 and Mac. Offline lookup survived an interrupted transfer, and a retry installed the requested language pack. | Check fallback and history through the download UI and on the Android candidate. Measure iPhone disk writes during lookup and idle. |
 | **aki.** | Make the cleanup preview and its receipt agree about what happened. | Scan a disposable tree with an inaccessible folder and a moved file. Compare time to first result and cancellation. Verify each selected item and measured free-space change. |
 
 Close verified localization and accessibility gaps as part of these tasks. Start with the shipped editions and high-use paths. Verify the twelve-language baseline, Arabic RTL, large text and screen readers. Keep Apple and Android UI native. Run tests locally and keep GitHub Actions off.
