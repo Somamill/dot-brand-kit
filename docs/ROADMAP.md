@@ -1,19 +1,23 @@
 # dot. suite roadmap
 
-Updated 1 December 2026. This is the shared delivery order. Each app keeps its own release schedule, issue tracker and testing evidence. Start with the app's `PRODUCT_FLOW.md` and the [cross-platform standard](CROSS_PLATFORM_STANDARD.md). Link work back to this roadmap in the implementing pull request.
+Updated 6 December 2026. This is the shared delivery order. Each app keeps its own release schedule, issue tracker and testing evidence. Start with the app's `PRODUCT_FLOW.md` and the [cross-platform standard](CROSS_PLATFORM_STANDARD.md). Link work back to this roadmap in the implementing pull request.
 
 ## Now — improve the first useful task
 
 | App | Next deliverable | Evidence before release |
 | --- | --- | --- |
-| **inei.** | Choose or take a photo, see a reversible comparison and save. Recover interrupted edits. | First save, recovery after restart, original preserved and current free editing and export work. |
-| **sovo.** | Import, play and resume in the right place. Prepare the existing Android 16 App Bundle for device and Play testing. | Resume after restart, locked-screen controls, revoked file access and offline playback. Verify the existing signing identity and the BOOX experience. |
-| **narai.** | Tap a word in a sample subtitle and return to video. Design verified offline Atlas delivery for Android. | First lookup and resume at the correct cue. Check actual Play download size, interrupted data installation and offline lookup. |
-| **yomiba.** | Open a readable page and resume at the right place. Test the Android candidate with local files. | Import and readable first page, restored position, migration, large text and file permission recovery. |
-| **dict.** | Make offline lookup the first visible task. Improve recovery when optional dictionary data is missing. | First useful result, saved-word recovery and offline lookup. Keep definition languages separate from UI languages. |
-| **aki.** | Show a safe preview of the proposed cleanup and make confirmation and recovery easy. | Denied permissions, old paths, interruption handling and explicit destructive confirmation. |
+| **inei.** | Verify reversible geometry and batch recovery. Then evaluate preset strength. | Measure cold preview and peak memory for a still and a RAW on the same device. Compare the saved render with the preview and revert to the original. |
+| **sovo.** | Reconcile Apple library recovery and Android playback candidates. | Import an M4B, seek, interrupt and relaunch. Check chapter, position and one playable copy. Compare idle wakeups on Android and save cost for 100 and 1,000 books on Apple. |
+| **narai.** | Reconcile the sample-scene and offline study candidate. | Play the café clip offline, save a word, seek during lookup and resume at the correct cue. Repeat after an interrupted Android pack download. |
+| **yomiba.** | Preserve the reader’s place through reflow, backgrounding and a deliberate rewind. | Reopen at the same passage and highlight on Apple. Repeat with the Android/BOOX candidate after sleep and restored file access. |
+| **dict.** | Reconcile overlapping multilingual and offline recovery work. | Interrupt a pack install, look up a word offline, detect the actual fallback language and retry. Measure iPhone disk writes during lookup and idle. |
+| **aki.** | Make the cleanup preview and its receipt agree about what happened. | Scan a disposable tree with an inaccessible folder and a moved file. Compare time to first result and cancellation. Verify each selected item and measured free-space change. |
 
 Close verified localization and accessibility gaps as part of these tasks. Start with the shipped editions and high-use paths. Verify the twelve-language baseline, Arabic RTL, large text and screen readers. Keep Apple and Android UI native. Run tests locally and keep GitHub Actions off.
+
+### Shared dictionary data
+
+Kotoba Atlas supplies data to multiple apps. Before adopting a new pack, reproduce the reported German and English glosses in the downloadable artifact and check an actual consumer lookup. Track compressed and installed size alongside cold lookup time. [Atlas development roadmap](https://github.com/Somamill/kotoba-atlas#development-roadmap)
 
 ## Next — one purchase pilot and one ads prototype
 
