@@ -46,6 +46,11 @@ DotSwitch("Notifications", isOn: $notificationsEnabled)
 
 Keep the icon and its hit area separate. An icon-only action needs a localized name and at least a 44-point touch target. A plain plus creates something new. Selection describes the current choice and stays distinct from transient press feedback. Preserve each product’s accent, layout, feature entry points and native focus behavior.
 
+## Home and Library
+
+Follow [Home and Library re-selection](ROOT_NAVIGATION.md) for native tabs,
+sidebars and clickable logos.
+
 ## Render the specimen on a Mac
 
 From the kit checkout, compile and render the fixture without opening a window.

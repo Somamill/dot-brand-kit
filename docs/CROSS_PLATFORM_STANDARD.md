@@ -11,6 +11,8 @@ Approved direction for future work. Applies to registered dot. products on every
 
 [Apple accessibility](https://developer.apple.com/design/human-interface-guidelines/accessibility) · [Material 3](https://developer.android.com/develop/ui/compose/designsystems/material3) · [Android app quality](https://developer.android.com/develop/adaptive-apps/quality-guidelines/core-app-quality) · [Android accessibility](https://developer.android.com/guide/topics/ui/accessibility/apps) · [WCAG 2.2](https://www.w3.org/TR/WCAG22/)
 
+Use the shared [Home and Library re-selection rule](ROOT_NAVIGATION.md) across platforms.
+
 ## Account sign-in
 
 - Offer **Sign in with Apple and Sign in with Google** on each supported Apple and Android edition as part of the standard account experience. Preserve local tasks and existing data when a user skips account setup, cancels authentication, signs out or loses network access. Show sign-in when users choose a connected feature. Do not add identity collection for features that have no account need.
