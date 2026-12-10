@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Define gestures for navigation, sheet dismissal, row actions and editing surfaces, with accessible alternatives and platform checks.
+
 - Require top-level Home or Library re-selection to return to the root and scroll to the top.
 
 - Accept AI translations for app and Store copy with internal checks. Make external language review optional.
