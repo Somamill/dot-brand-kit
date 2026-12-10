@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "policyVersion": 27,
+  "policyVersion": 28,
   "files": {
     "AGENT_DEVELOPMENT.md": {
       "path": "docs/AGENT_DEVELOPMENT.md",
-      "sha256": "03617a7613595fb78e5bea98202ece9d04e0d0ea52e11966183f975eeebac7be"
+      "sha256": "a1b6a34f3f01a921e7a708cd5444416d29514af425857af41419b49bdf820a1e"
     },
     "TOOL_CATALOG.md": {
       "path": "docs/TOOL_CATALOG.md",

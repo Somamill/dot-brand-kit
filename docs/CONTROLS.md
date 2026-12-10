@@ -46,6 +46,20 @@ DotSwitch("Notifications", isOn: $notificationsEnabled)
 
 Keep the icon and its hit area separate. An icon-only action needs a localized name and at least a 44-point touch target. A plain plus creates something new. Selection describes the current choice and stays distinct from transient press feedback. Preserve each product’s accent, layout, feature entry points and native focus behavior.
 
+## Swipes and direct manipulation
+
+| Surface | Expected behavior |
+| --- | --- |
+| Navigation stack | Use the platform Back gesture on a pushed detail. On Android let system Back close the topmost surface first. Reserve system edges when a reader, carousel or editor handles horizontal movement. |
+| Sheet or player | Pull down to dismiss a transient sheet. Show the platform grabber or provide a dedicated handle on a custom sheet. Keep an accessible Close or Back action. Use the same close path to preserve playback, the draft, scroll position and focus. |
+| List row | Use native swipe actions where the row has a useful shortcut. Full travel may commit a safe action such as opening, previewing or queueing an item. Destructive or irreversible actions require an explicit choice. |
+| Content canvas | Place horizontal navigation on its owning surface, such as pages or artwork. Keep vertical scrolling, pinching, selecting text, handwriting, sliders and scrubbing available. Compare horizontal and vertical travel, ignore canceled or multi-finger touches and perform at most one action per gesture. |
+| Mac | Use native trackpad row actions or navigation where available. Retain the menu, mouse and keyboard paths. A single-window utility needs no invented Back destination. |
+
+Provide a visible or accessible equivalent for every shortcut. Mirror previous and next for the actual reading or layout direction; media time and editing coordinates retain their own meaning. Respect Reduce Motion. Screen readers must be able to invoke the action without intercepting their navigation gestures.
+
+For each changed workflow, exercise a completed swipe, a short or reversed drag, vertical movement over the same surface and the non-gesture action. Check RTL where direction matters, the first and last item, and state after returning. Record the tested input and platform. A passing touch test does not establish trackpad or screen-reader behavior.
+
 ## Home and Library
 
 Follow [Home and Library re-selection](ROOT_NAVIGATION.md) for native tabs,
