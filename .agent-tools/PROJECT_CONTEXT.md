@@ -12,7 +12,7 @@ foundation/tokens.json; foundation/credits.json; docs/CREDITS.md; products/*.jso
 
 ## Tools and checks
 
-Dependency-free Python token/manifest build and validators; policy sync tests. Run python3 scripts/foundation.py --check, python3 scripts/build.py, python3 kit/check.py and python3 tests/test_policy_sync.py. For task-specific tool choice, verify current availability/configuration using the shared tool map. Record the actual checks and rendered evidence in the task PR; this context file alone is not test evidence.
+Dependency-free Python token/manifest build and validators; policy sync tests. Run python3 scripts/foundation.py --check, python3 scripts/build.py, python3 kit/check.py, python3 tests/test_kit_check.py and python3 tests/test_policy_sync.py. The vendored kit checker validates contrast and exact generated exports even under optimized Python; generation and validation share the same token renderer. For task-specific tool choice, verify current availability/configuration using the shared tool map. Record the actual checks and rendered evidence in the task PR; this context file alone is not test evidence.
 
 ## Localization readiness
 
