@@ -138,4 +138,31 @@ function createFakeDriver() {
   }
   return {update,resolve,snapshot:()=>({...counters,decision:decide(input)})};
 }
-module.exports={manifest,validScope,sameScope,entitlement,transition,decide,createFakeDriver};
+// Independent, read-only registration check; it cannot enable a provider,
+// make a purchase or interpret a localized price string. The observations
+// come from the owner's draft configuration and the app source contract.
+function checkAppleDraft(input) {
+  const reject = reason => ({matchesDraft:false, mayEnableCommerce:false, reason});
+  if (!input || !validScope(input.scope)) return reject("unknown_scope");
+  const row = candidates[input.scope.variant], registration = row.draftTarget;
+  if (row.store !== "apple" || registration?.expectedStatus !== "registered_draft")
+    return reject("not_registered_apple_draft");
+  const proof = input.observedDraft;
+  if (!proof || proof.productId !== row.productId ||
+      input.sourceProductId !== row.productId ||
+      proof.bundleId !== row.bundleId || proof.purchaseType !== row.purchaseType ||
+      proof.status !== registration.expectedStatus)
+    return reject("product_or_source_mismatch");
+  if (proof.territory !== registration.territory ||
+      proof.currency !== registration.currency ||
+      proof.amount !== registration.amount ||
+      proof.amount !== row.targetPriceJPY || proof.amount !== manifest.price.amount)
+    return reject("draft_price_mismatch");
+  // Matching registration metadata is not an entitlement or delivered benefit.
+  // A caller-supplied approval cannot override the hard-off owner policy.
+  if (input.benefitApproved !== true || registration.benefitApproved !== true)
+    return {matchesDraft:true, mayEnableCommerce:false, reason:"benefit_not_approved"};
+  return {matchesDraft:true, mayEnableCommerce:false, reason:"production_not_authorized"};
+}
+
+module.exports={manifest,validScope,sameScope,entitlement,transition,decide,createFakeDriver,checkAppleDraft};

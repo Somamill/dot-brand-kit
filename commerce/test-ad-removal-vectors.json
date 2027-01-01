@@ -1085,5 +1085,117 @@
         false
       ]
     }
+  ],
+  "appleDraftVectors": [
+    {
+      "name": "obsolete 999 price",
+      "proofPatch": {
+        "amount": 999
+      },
+      "expect": {
+        "matchesDraft": false,
+        "mayEnableCommerce": false,
+        "reason": "draft_price_mismatch"
+      }
+    },
+    {
+      "name": "string amount",
+      "proofPatch": {
+        "amount": "1000"
+      },
+      "expect": {
+        "matchesDraft": false,
+        "mayEnableCommerce": false,
+        "reason": "draft_price_mismatch"
+      }
+    },
+    {
+      "name": "currency mismatch",
+      "proofPatch": {
+        "currency": "USD"
+      },
+      "expect": {
+        "matchesDraft": false,
+        "mayEnableCommerce": false,
+        "reason": "draft_price_mismatch"
+      }
+    },
+    {
+      "name": "territory mismatch",
+      "proofPatch": {
+        "territory": "USA"
+      },
+      "expect": {
+        "matchesDraft": false,
+        "mayEnableCommerce": false,
+        "reason": "draft_price_mismatch"
+      }
+    },
+    {
+      "name": "product mismatch",
+      "proofPatch": {
+        "productId": "wrong"
+      },
+      "expect": {
+        "matchesDraft": false,
+        "mayEnableCommerce": false,
+        "reason": "product_or_source_mismatch"
+      }
+    },
+    {
+      "name": "bundle mismatch",
+      "proofPatch": {
+        "bundleId": "wrong"
+      },
+      "expect": {
+        "matchesDraft": false,
+        "mayEnableCommerce": false,
+        "reason": "product_or_source_mismatch"
+      }
+    },
+    {
+      "name": "wrong product type",
+      "proofPatch": {
+        "purchaseType": "subscription"
+      },
+      "expect": {
+        "matchesDraft": false,
+        "mayEnableCommerce": false,
+        "reason": "product_or_source_mismatch"
+      }
+    },
+    {
+      "name": "unregistered",
+      "proofPatch": {
+        "status": "unregistered"
+      },
+      "expect": {
+        "matchesDraft": false,
+        "mayEnableCommerce": false,
+        "reason": "product_or_source_mismatch"
+      }
+    },
+    {
+      "name": "source mismatch",
+      "patch": {
+        "sourceProductId": "wrong"
+      },
+      "expect": {
+        "matchesDraft": false,
+        "mayEnableCommerce": false,
+        "reason": "product_or_source_mismatch"
+      }
+    },
+    {
+      "name": "unrecognized variant",
+      "scopePatch": {
+        "variant": "unknown"
+      },
+      "expect": {
+        "matchesDraft": false,
+        "mayEnableCommerce": false,
+        "reason": "unknown_scope"
+      }
+    }
   ]
 }
