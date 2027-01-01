@@ -12,7 +12,7 @@ foundation/tokens.json; foundation/credits.json; docs/CREDITS.md; products/*.jso
 
 ## Tools and checks
 
-Dependency-free Python token/manifest build and validators; policy sync tests. Run python3 scripts/foundation.py --check, python3 scripts/build.py, python3 kit/check.py and python3 tests/test_policy_sync.py. Test-only commerce policy: node --test tests/test_ad_removal.cjs; this reference and golden vectors do not grant permission to add native production SDKs or purchases. For task-specific tool choice, verify current availability/configuration using the shared tool map. Record the actual checks and rendered evidence in the task PR; this context file alone is not test evidence.
+Dependency-free Python token/manifest build and validators; policy sync tests. Run python3 scripts/foundation.py --check, python3 scripts/build.py, python3 kit/check.py and python3 tests/test_policy_sync.py. Test-only commerce policy: node --test tests/test_ad_removal.cjs; six Apple SKU/JPY 1,000 draft-target cross-checks fail closed on mismatches and always block live commerce. The public rule does not assert private account registration or actual storefront price. This reference and golden vectors do not grant permission to add native production SDKs or purchases. For task-specific tool choice, verify current availability/configuration using the shared tool map. Record the actual checks and rendered evidence in the task PR; this context file alone is not test evidence.
 
 ## Localization readiness
 

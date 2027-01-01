@@ -1,14 +1,14 @@
 "use strict";
 const {test} = require("node:test");
 const assert = require("node:assert/strict");
-const {manifest,entitlement,transition,decide,createFakeDriver,validScope} = require("../commerce/test-ad-removal.cjs");
+const {manifest,entitlement,transition,decide,createFakeDriver,validScope,checkAppleDraft} = require("../commerce/test-ad-removal.cjs");
 const golden=require("../commerce/test-ad-removal-vectors.json");
 const output=d=>golden.outputOrder.map(k=>d[k]);
 const noAds=[false,false,false,false,false];
 
 test("test-only manifest has no live flags, unique candidate SKUs, and hard exclusions",()=>{
   assert.equal(manifest.defaultMode,"disabled");assert.equal(manifest.liveEnabled,false);
-  assert.deepEqual(manifest.price,{currency:"JPY",amount:999,kind:"target_only",storePriceVerified:false});
+  assert.deepEqual(manifest.price,{currency:"JPY",amount:1000,kind:"target_only",storePriceVerified:false});
   const ids=new Set();
   for(const [variant,row] of Object.entries(manifest.variants)){
     assert.equal(row.liveEnabled,false,variant);
@@ -18,7 +18,7 @@ test("test-only manifest has no live flags, unique candidate SKUs, and hard excl
       continue;
     }
     assert.equal(row.purchaseType,"non_consumable");
-    assert.equal(row.targetPriceJPY,999);
+    assert.equal(row.targetPriceJPY,1000);
     assert.match(row.productId,/\.removeads\.lifetime(?:\.play)?$/);
     assert.equal(ids.has(row.productId),false);ids.add(row.productId);
     const scope={variant,store:row.store,productId:row.productId,epoch:1};
@@ -129,4 +129,44 @@ test("fake provider has no late banner or duplicate request after policy change"
   assert.equal(d.snapshot().requests,3);
   assert.equal(d.update({...golden.base,mode:"production"}),null);
   assert.equal(d.snapshot().requests,3);
+});
+
+test("six Apple draft targets match source SKU and JPY1000, but never enable commerce",()=>{
+  // Actual native candidate IDs verified against the six independent app
+  // source implementations; no private ASC IDs, receipts or credentials.
+  const sourceIDs={
+    "sovo.apple":"io.github.somamill.listen.mobile.removeads.lifetime",
+    "dict.apple":"app.dot.dict.removeads.lifetime",
+    "yomiba.apple":"io.github.somamill.read.mobile.removeads.lifetime",
+    "inei.apple":"com.somamill.inei.removeads.lifetime",
+    "aki.apple":"com.somamill.clean.removeads.lifetime",
+    "narai.apple":"com.somamill.immersed.removeads.lifetime"
+  };
+  assert.deepEqual(Object.keys(manifest.variants).filter(k=>manifest.variants[k].draftTarget).sort(),
+    Object.keys(sourceIDs).sort());
+  for(const [variant,sourceProductId] of Object.entries(sourceIDs)){
+    const row=manifest.variants[variant];
+    assert.equal(row.productId,sourceProductId);
+    assert.deepEqual(row.draftTarget,{expectedStatus:"registered_draft",territory:"JPN",currency:"JPY",amount:1000,benefitApproved:false});
+    const base={scope:{variant,store:"apple",productId:row.productId,epoch:1},sourceProductId,
+      observedDraft:{productId:row.productId,bundleId:row.bundleId,purchaseType:"non_consumable",
+        status:"registered_draft",territory:"JPN",currency:"JPY",amount:1000},benefitApproved:false};
+    for(const approved of [false,true,undefined]){
+      assert.deepEqual(checkAppleDraft({...base,benefitApproved:approved}),
+        {matchesDraft:true,mayEnableCommerce:false,reason:"benefit_not_approved"});
+    }
+    for(const v of golden.appleDraftVectors){
+      const input={...base,...v.patch,
+        scope:{...base.scope,...v.scopePatch},observedDraft:{...base.observedDraft,...v.proofPatch}};
+      assert.deepEqual(checkAppleDraft(input),v.expect,variant+" "+v.name);
+    }
+  }
+  for(const variant of Object.keys(manifest.variants).filter(k=>!sourceIDs[k])){
+    const row=manifest.variants[variant];
+    const r=checkAppleDraft({scope:{variant,store:row.store,productId:row.productId,epoch:1}});
+    assert.equal(r.matchesDraft,false);assert.equal(r.mayEnableCommerce,false);
+  }
+  for(const invalid of [null,undefined,{},false,"test"]){
+    assert.equal(checkAppleDraft(invalid).mayEnableCommerce,false);
+  }
 });

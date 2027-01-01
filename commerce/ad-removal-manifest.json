@@ -5,7 +5,7 @@
   "liveEnabled": false,
   "price": {
     "currency": "JPY",
-    "amount": 999,
+    "amount": 1000,
     "kind": "target_only",
     "storePriceVerified": false
   },
@@ -16,7 +16,7 @@
       "bundleId": "io.github.somamill.listen.mobile",
       "productId": "io.github.somamill.listen.mobile.removeads.lifetime",
       "purchaseType": "non_consumable",
-      "targetPriceJPY": 999,
+      "targetPriceJPY": 1000,
       "placement": "library_idle",
       "devices": [
         "phone",
@@ -24,7 +24,14 @@
         "mac"
       ],
       "status": "test_candidate",
-      "liveEnabled": false
+      "liveEnabled": false,
+      "draftTarget": {
+        "expectedStatus": "registered_draft",
+        "territory": "JPN",
+        "currency": "JPY",
+        "amount": 1000,
+        "benefitApproved": false
+      }
     },
     "sovo.android": {
       "app": "sovo",
@@ -32,7 +39,7 @@
       "bundleId": "dev.sovo.player",
       "productId": "dev.sovo.player.removeads.lifetime",
       "purchaseType": "non_consumable",
-      "targetPriceJPY": 999,
+      "targetPriceJPY": 1000,
       "placement": "library_idle",
       "devices": [
         "phone"
@@ -46,7 +53,7 @@
       "bundleId": "app.dot.dict",
       "productId": "app.dot.dict.removeads.lifetime",
       "purchaseType": "non_consumable",
-      "targetPriceJPY": 999,
+      "targetPriceJPY": 1000,
       "placement": "settings_idle",
       "devices": [
         "phone",
@@ -54,7 +61,14 @@
         "mac"
       ],
       "status": "test_candidate",
-      "liveEnabled": false
+      "liveEnabled": false,
+      "draftTarget": {
+        "expectedStatus": "registered_draft",
+        "territory": "JPN",
+        "currency": "JPY",
+        "amount": 1000,
+        "benefitApproved": false
+      }
     },
     "dict.android": {
       "app": "dict",
@@ -62,7 +76,7 @@
       "bundleId": "app.dot.dict",
       "productId": "app.dot.dict.removeads.lifetime.play",
       "purchaseType": "non_consumable",
-      "targetPriceJPY": 999,
+      "targetPriceJPY": 1000,
       "placement": "settings_idle",
       "devices": [
         "phone",
@@ -77,7 +91,7 @@
       "bundleId": "com.somamill.immersed",
       "productId": "com.somamill.immersed.removeads.lifetime",
       "purchaseType": "non_consumable",
-      "targetPriceJPY": 999,
+      "targetPriceJPY": 1000,
       "placement": "library_idle",
       "devices": [
         "phone",
@@ -85,7 +99,14 @@
         "mac"
       ],
       "status": "test_candidate",
-      "liveEnabled": false
+      "liveEnabled": false,
+      "draftTarget": {
+        "expectedStatus": "registered_draft",
+        "territory": "JPN",
+        "currency": "JPY",
+        "amount": 1000,
+        "benefitApproved": false
+      }
     },
     "narai.android": {
       "app": "narai",
@@ -93,7 +114,7 @@
       "bundleId": "com.somamill.immersed",
       "productId": "com.somamill.immersed.removeads.lifetime.play",
       "purchaseType": "non_consumable",
-      "targetPriceJPY": 999,
+      "targetPriceJPY": 1000,
       "placement": "library_idle",
       "devices": [
         "phone",
@@ -108,14 +129,21 @@
       "bundleId": "com.somamill.inei",
       "productId": "com.somamill.inei.removeads.lifetime",
       "purchaseType": "non_consumable",
-      "targetPriceJPY": 999,
+      "targetPriceJPY": 1000,
       "placement": "library_idle",
       "devices": [
         "phone",
         "tablet"
       ],
       "status": "test_candidate",
-      "liveEnabled": false
+      "liveEnabled": false,
+      "draftTarget": {
+        "expectedStatus": "registered_draft",
+        "territory": "JPN",
+        "currency": "JPY",
+        "amount": 1000,
+        "benefitApproved": false
+      }
     },
     "inei.android": {
       "app": "inei",
@@ -123,7 +151,7 @@
       "bundleId": "app.dot.inei",
       "productId": "app.dot.inei.removeads.lifetime",
       "purchaseType": "non_consumable",
-      "targetPriceJPY": 999,
+      "targetPriceJPY": 1000,
       "placement": "library_idle",
       "devices": [
         "phone",
@@ -138,14 +166,21 @@
       "bundleId": "io.github.somamill.read.mobile",
       "productId": "io.github.somamill.read.mobile.removeads.lifetime",
       "purchaseType": "non_consumable",
-      "targetPriceJPY": 999,
+      "targetPriceJPY": 1000,
       "placement": "library_idle",
       "devices": [
         "phone",
         "tablet"
       ],
       "status": "test_candidate",
-      "liveEnabled": false
+      "liveEnabled": false,
+      "draftTarget": {
+        "expectedStatus": "registered_draft",
+        "territory": "JPN",
+        "currency": "JPY",
+        "amount": 1000,
+        "benefitApproved": false
+      }
     },
     "yomiba.android": {
       "app": "yomiba",
@@ -153,7 +188,7 @@
       "bundleId": "io.github.somamill.read.mobile",
       "productId": "io.github.somamill.read.mobile.removeads.lifetime.play",
       "purchaseType": "non_consumable",
-      "targetPriceJPY": 999,
+      "targetPriceJPY": 1000,
       "placement": "library_idle",
       "devices": [
         "phone",
@@ -168,13 +203,20 @@
       "bundleId": "com.somamill.clean",
       "productId": "com.somamill.clean.removeads.lifetime",
       "purchaseType": "non_consumable",
-      "targetPriceJPY": 999,
+      "targetPriceJPY": 1000,
       "placement": "settings_idle",
       "devices": [
         "mac"
       ],
       "status": "test_candidate",
-      "liveEnabled": false
+      "liveEnabled": false,
+      "draftTarget": {
+        "expectedStatus": "registered_draft",
+        "territory": "JPN",
+        "currency": "JPY",
+        "amount": 1000,
+        "benefitApproved": false
+      }
     },
     "yume": {
       "app": "yume",
