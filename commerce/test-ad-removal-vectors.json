@@ -1,0 +1,1089 @@
+{
+  "schemaVersion": 1,
+  "outputOrder": [
+    "mayInitTestProvider",
+    "mayRequestTestAd",
+    "mayShowTestBanner",
+    "mayOfferMockRemoval",
+    "mayRestoreMockPurchase"
+  ],
+  "base": {
+    "scope": {
+      "variant": "sovo.android",
+      "store": "google_play",
+      "productId": "dev.sovo.player.removeads.lifetime",
+      "epoch": 1
+    },
+    "mode": "test",
+    "distribution": "test_store",
+    "explicitTestOptIn": true,
+    "device": "phone",
+    "audience": "approved_test",
+    "foreground": true,
+    "workflowActive": false,
+    "purchaseInProgress": false,
+    "online": true,
+    "placement": "library_idle",
+    "completedFirstTask": true,
+    "consent": "granted",
+    "consentCurrent": true,
+    "canRequestAds": true,
+    "provider": "fake",
+    "providerInitialized": false,
+    "adLoadState": "idle",
+    "entitlement": {
+      "scope": {
+        "variant": "sovo.android",
+        "store": "google_play",
+        "productId": "dev.sovo.player.removeads.lifetime",
+        "epoch": 1
+      },
+      "state": "verified_free",
+      "fresh": true,
+      "rememberedPaid": false
+    }
+  },
+  "vectors": [
+    {
+      "name": "explicit fake init",
+      "patch": {},
+      "expect": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "request once initialized",
+      "patch": {
+        "providerInitialized": true
+      },
+      "expect": [
+        false,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "ready banner/offer",
+      "patch": {
+        "providerInitialized": true,
+        "adLoadState": "ready"
+      },
+      "expect": [
+        false,
+        false,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "name": "in flight no duplicate",
+      "patch": {
+        "providerInitialized": true,
+        "adLoadState": "loading"
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "verified official test mode only",
+      "patch": {
+        "provider": "official_test",
+        "officialTestVerified": true
+      },
+      "expect": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "explicit restore without consent",
+      "patch": {
+        "placement": "settings_idle",
+        "userRequestedRestore": true,
+        "consent": "denied",
+        "completedFirstTask": false,
+        "entitlement": {
+          "scope": {
+            "variant": "sovo.android",
+            "store": "google_play",
+            "productId": "dev.sovo.player.removeads.lifetime",
+            "epoch": 1
+          },
+          "state": "unknown",
+          "fresh": false,
+          "rememberedPaid": false
+        }
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "name": "default disabled",
+      "patch": {
+        "mode": "disabled"
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "production",
+      "patch": {
+        "mode": "production"
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "direct",
+      "patch": {
+        "distribution": "direct"
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "portable",
+      "patch": {
+        "distribution": "portable"
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "web",
+      "patch": {
+        "distribution": "web"
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "actual store production track",
+      "patch": {
+        "distribution": "store"
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "no explicit opt-in",
+      "patch": {
+        "explicitTestOptIn": false
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "BOOX",
+      "patch": {
+        "device": "boox"
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "eReader",
+      "patch": {
+        "device": "eink"
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "unsupported tablet pilot",
+      "patch": {
+        "device": "tablet"
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "audience unknown",
+      "patch": {
+        "audience": "unknown"
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "kids",
+      "patch": {
+        "audience": "child"
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "background",
+      "patch": {
+        "foreground": false
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "active task",
+      "patch": {
+        "workflowActive": true
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "purchase in progress",
+      "patch": {
+        "purchaseInProgress": true
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "offline",
+      "patch": {
+        "online": false
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "first task incomplete",
+      "patch": {
+        "completedFirstTask": false
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "denied consent",
+      "patch": {
+        "consent": "denied"
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "unknown consent",
+      "patch": {
+        "consent": "unknown"
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "stale consent",
+      "patch": {
+        "consentCurrent": false
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "UMP canRequestAds false",
+      "patch": {
+        "canRequestAds": false
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "provider not test",
+      "patch": {
+        "provider": "production"
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "unverified official test",
+      "patch": {
+        "provider": "official_test",
+        "officialTestVerified": false
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "load failed",
+      "patch": {
+        "providerInitialized": true,
+        "adLoadState": "failed"
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "bad provider state",
+      "patch": {
+        "providerInitialized": false,
+        "adLoadState": "ready"
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "stale free",
+      "patch": {
+        "entitlement": {
+          "scope": {
+            "variant": "sovo.android",
+            "store": "google_play",
+            "productId": "dev.sovo.player.removeads.lifetime",
+            "epoch": 1
+          },
+          "state": "verified_free",
+          "fresh": false,
+          "rememberedPaid": false
+        }
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "remembered paid safeguards stale free",
+      "patch": {
+        "entitlement": {
+          "scope": {
+            "variant": "sovo.android",
+            "store": "google_play",
+            "productId": "dev.sovo.player.removeads.lifetime",
+            "epoch": 1
+          },
+          "state": "verified_free",
+          "fresh": true,
+          "rememberedPaid": true
+        }
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "scope wrong epoch",
+      "patch": {
+        "entitlement": {
+          "scope": {
+            "variant": "sovo.android",
+            "store": "google_play",
+            "productId": "dev.sovo.player.removeads.lifetime",
+            "epoch": 0
+          },
+          "state": "verified_free",
+          "fresh": true,
+          "rememberedPaid": false
+        }
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "product mismatch",
+      "patch": {
+        "scope": {
+          "variant": "sovo.android",
+          "store": "google_play",
+          "productId": "wrong.product",
+          "epoch": 1
+        }
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "wrong Store",
+      "patch": {
+        "scope": {
+          "variant": "sovo.android",
+          "store": "apple",
+          "productId": "dev.sovo.player.removeads.lifetime",
+          "epoch": 1
+        }
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "forbidden/not designated screen player",
+      "patch": {
+        "placement": "player"
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "forbidden/not designated screen reading",
+      "patch": {
+        "placement": "reading"
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "forbidden/not designated screen capture",
+      "patch": {
+        "placement": "capture"
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "forbidden/not designated screen camera",
+      "patch": {
+        "placement": "camera"
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "forbidden/not designated screen editor",
+      "patch": {
+        "placement": "editor"
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "forbidden/not designated screen editing",
+      "patch": {
+        "placement": "editing"
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "forbidden/not designated screen export",
+      "patch": {
+        "placement": "export"
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "forbidden/not designated screen cleanup",
+      "patch": {
+        "placement": "cleanup"
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "forbidden/not designated screen onboarding",
+      "patch": {
+        "placement": "onboarding"
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "forbidden/not designated screen widget",
+      "patch": {
+        "placement": "widget"
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "forbidden/not designated screen notification",
+      "patch": {
+        "placement": "notification"
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "forbidden/not designated screen lookup",
+      "patch": {
+        "placement": "lookup"
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "forbidden/not designated screen gameplay",
+      "patch": {
+        "placement": "gameplay"
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "forbidden/not designated screen dialog",
+      "patch": {
+        "placement": "dialog"
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "forbidden/not designated screen payment",
+      "patch": {
+        "placement": "payment"
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "forbidden/not designated screen settings_idle",
+      "patch": {
+        "placement": "settings_idle"
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "entitlement unknown",
+      "patch": {
+        "entitlement": {
+          "scope": {
+            "variant": "sovo.android",
+            "store": "google_play",
+            "productId": "dev.sovo.player.removeads.lifetime",
+            "epoch": 1
+          },
+          "state": "unknown",
+          "fresh": false,
+          "rememberedPaid": false
+        }
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "entitlement pending",
+      "patch": {
+        "entitlement": {
+          "scope": {
+            "variant": "sovo.android",
+            "store": "google_play",
+            "productId": "dev.sovo.player.removeads.lifetime",
+            "epoch": 1
+          },
+          "state": "pending",
+          "fresh": false,
+          "rememberedPaid": false
+        }
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "entitlement unverified",
+      "patch": {
+        "entitlement": {
+          "scope": {
+            "variant": "sovo.android",
+            "store": "google_play",
+            "productId": "dev.sovo.player.removeads.lifetime",
+            "epoch": 1
+          },
+          "state": "unverified",
+          "fresh": false,
+          "rememberedPaid": false
+        }
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "entitlement failure",
+      "patch": {
+        "entitlement": {
+          "scope": {
+            "variant": "sovo.android",
+            "store": "google_play",
+            "productId": "dev.sovo.player.removeads.lifetime",
+            "epoch": 1
+          },
+          "state": "failure",
+          "fresh": false,
+          "rememberedPaid": false
+        }
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "entitlement cancelled",
+      "patch": {
+        "entitlement": {
+          "scope": {
+            "variant": "sovo.android",
+            "store": "google_play",
+            "productId": "dev.sovo.player.removeads.lifetime",
+            "epoch": 1
+          },
+          "state": "cancelled",
+          "fresh": false,
+          "rememberedPaid": false
+        }
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "entitlement refunded",
+      "patch": {
+        "entitlement": {
+          "scope": {
+            "variant": "sovo.android",
+            "store": "google_play",
+            "productId": "dev.sovo.player.removeads.lifetime",
+            "epoch": 1
+          },
+          "state": "refunded",
+          "fresh": false,
+          "rememberedPaid": false
+        }
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "entitlement revoked",
+      "patch": {
+        "entitlement": {
+          "scope": {
+            "variant": "sovo.android",
+            "store": "google_play",
+            "productId": "dev.sovo.player.removeads.lifetime",
+            "epoch": 1
+          },
+          "state": "revoked",
+          "fresh": false,
+          "rememberedPaid": false
+        }
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "entitlement account_changed",
+      "patch": {
+        "entitlement": {
+          "scope": {
+            "variant": "sovo.android",
+            "store": "google_play",
+            "productId": "dev.sovo.player.removeads.lifetime",
+            "epoch": 1
+          },
+          "state": "account_changed",
+          "fresh": false,
+          "rememberedPaid": false
+        }
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "entitlement restore_started",
+      "patch": {
+        "entitlement": {
+          "scope": {
+            "variant": "sovo.android",
+            "store": "google_play",
+            "productId": "dev.sovo.player.removeads.lifetime",
+            "epoch": 1
+          },
+          "state": "restore_started",
+          "fresh": false,
+          "rememberedPaid": false
+        }
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "entitlement paid_cached",
+      "patch": {
+        "entitlement": {
+          "scope": {
+            "variant": "sovo.android",
+            "store": "google_play",
+            "productId": "dev.sovo.player.removeads.lifetime",
+            "epoch": 1
+          },
+          "state": "paid_cached",
+          "fresh": false,
+          "rememberedPaid": true
+        }
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "entitlement verified_paid",
+      "patch": {
+        "entitlement": {
+          "scope": {
+            "variant": "sovo.android",
+            "store": "google_play",
+            "productId": "dev.sovo.player.removeads.lifetime",
+            "epoch": 1
+          },
+          "state": "verified_paid",
+          "fresh": false,
+          "rememberedPaid": true
+        }
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "hard blocked yume",
+      "patch": {
+        "scope": {
+          "variant": "yume",
+          "store": "apple",
+          "productId": "fabricated.removeads.lifetime",
+          "epoch": 1
+        }
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "hard blocked shinkoiwa",
+      "patch": {
+        "scope": {
+          "variant": "shinkoiwa",
+          "store": "apple",
+          "productId": "fabricated.removeads.lifetime",
+          "epoch": 1
+        }
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "name": "hard blocked pobumo",
+      "patch": {
+        "scope": {
+          "variant": "pobumo",
+          "store": "apple",
+          "productId": "fabricated.removeads.lifetime",
+          "epoch": 1
+        }
+      },
+      "expect": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    }
+  ]
+}
