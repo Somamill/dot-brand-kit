@@ -4,10 +4,29 @@ import re
 import sys
 from pathlib import Path
 
-from palette import validate_palette
+from palette import HEX, contrast, validate_palette
 
 root = Path(__file__).resolve().parents[1]
 tokens = json.loads((root / 'foundation/tokens.json').read_text())
+# The generic 2.x roles are consumed before any product accent overrides.
+# Validate them before writing outputs; the legacy 1.x checker is separate.
+for theme in ('light', 'dark'):
+    palette = tokens['colors'][theme]
+    roles = {key: palette[key] for key in ('background', 'surface', 'text', 'secondaryText')}
+    roles.update({key: tokens['colors'][key][theme] for key in ('accent', 'onAccent')})
+    for key, color in roles.items():
+        if not isinstance(color, str) or not HEX.fullmatch(color):
+            raise ValueError(f'invalid foundation {theme} {key} color')
+    for foreground in ('text', 'secondaryText', 'accent'):
+        for background in ('background', 'surface'):
+            if contrast(roles[foreground], roles[background]) < 4.5:
+                raise ValueError(f'foundation {theme} {foreground} on {background} fails 4.5:1 contrast')
+    if contrast(roles['accent'], roles['onAccent']) < 4.5:
+        raise ValueError(f'foundation {theme} accent action foreground fails 4.5:1 contrast')
+minimum_target = tokens['interaction']['minTarget']
+if type(minimum_target) is not int or minimum_target < 44:
+    raise ValueError('foundation minTarget must be an integer of at least 44')
+
 registry = {}
 seen = set()
 for path in sorted((root / 'products').glob('*.json')):
