@@ -38,3 +38,7 @@ product identity and platform checks.
 Release preflight can use the App Store Compliance scanner where its platform
 coverage applies. The release playbook still governs native evidence and
 submission.
+
+## Feedback standard
+
+The generic docs/FEEDBACK.md and synthetic fixtures/feedback schema v1 define completion and preference semantics. Run node tests/test_feedback.cjs; this cannot validate native haptics, accessibility, performance or adoption.
