@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Document accessible task feedback and a versioned synthetic trace validator with negative-case checks. No app adoption or token changes.
+
 - Define gestures for navigation, sheet dismissal, row actions and editing surfaces, with accessible alternatives and platform checks.
 
 - Require top-level Home or Library re-selection to return to the root and scroll to the top.
