@@ -45,3 +45,7 @@ commands. Record observed tool outcomes through the supported wrapper or explici
 allowlisted receipt path. Never upload raw logs, arguments, credentials, private
 code or personal paths. Report pending publication or missing instrumentation.
 No Actions workflow, webhook, additional credential scope or poller is authorized.
+
+## App commerce
+
+Use the shared commerce playbook for monetization proposals, purchase implementation and release readiness. [Commerce playbook](docs/COMMERCE_PLAYBOOK.md)
