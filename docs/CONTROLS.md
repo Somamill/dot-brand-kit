@@ -73,3 +73,7 @@ From the kit checkout, compile and render the fixture without opening a window.
 swiftc Sources/DotFoundation/*.swift fixtures/render-controls.swift -o /tmp/dot-controls-preview
 /tmp/dot-controls-preview /tmp/dot-controls.png
 ```
+
+## Feedback
+
+Use [rewarding interactions](FEEDBACK.md) for committed task results, optional effects, accessible status and negative tests.
