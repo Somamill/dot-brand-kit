@@ -38,3 +38,5 @@ product identity and platform checks.
 Release preflight can use the App Store Compliance scanner where its platform
 coverage applies. The release playbook still governs native evidence and
 submission.
+
+Web interaction dimensions are exported from the 2.x foundation's canonical tokens and consumed by the shared control CSS in both logical axes; regression coverage is in tests/test_web_interaction_tokens.py. Native and browser proof remain distinct.

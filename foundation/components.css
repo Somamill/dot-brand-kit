@@ -15,7 +15,8 @@
 .dot-caption { color: var(--dot-secondaryText); font-size: var(--dot-captionSize); }
 .dot-button, .dot-search {
   box-sizing: border-box;
-  min-block-size: 44px;
+  min-block-size: var(--dot-minTarget, 44px);
+  min-inline-size: var(--dot-minTarget, 44px);
   font: inherit;
   color: inherit;
   background: var(--dot-surface);
@@ -26,7 +27,7 @@
 .dot-button { font-weight: var(--dot-buttonWeight); }
 .dot-button:active { background: var(--dot-border); }
 .dot-button:disabled { opacity: .6; }
-.dot-surface :focus-visible { outline: 2px solid var(--dot-accent); outline-offset: 3px; }
+.dot-surface :focus-visible { outline: var(--dot-focusWidth, 2px) solid var(--dot-accent); outline-offset: 3px; }
 
 .dot-button, .dot-search { max-inline-size: 100%; }
 .dot-button { overflow-wrap: anywhere; }
