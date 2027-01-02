@@ -26,6 +26,23 @@ def main():
     log = scratch / "snapshot.log"
     env["TMPDIR"] = str(scratch)
     env["SNAPSHOT_ARTIFACTS"] = str(scratch / "artifacts")
+    ignored_top = os.environ.get("DOT_SNAPSHOT_IGNORE_TOP")
+    if ignored_top:
+        if not ignored_top.isdecimal() or not 1 <= int(ignored_top) <= 200:
+            sys.exit("DOT_SNAPSHOT_IGNORE_TOP must be 1–200 pixels.")
+        for name, image in (("reference", reference), ("capture", capture)):
+            folder = scratch / name
+            folder.mkdir()
+            normalized = folder / image.name
+            width = int(subprocess.check_output(["vipsheader", "-f", "width", image], text=True))
+            height = int(subprocess.check_output(["vipsheader", "-f", "height", image], text=True))
+            if int(ignored_top) >= height:
+                sys.exit("The status-bar mask must be smaller than the image.")
+            subprocess.run(
+                ["vips", "crop", image, normalized, "0", ignored_top, str(width),
+                 str(height - int(ignored_top))], check=True,
+            )
+            env["DOT_SNAPSHOT_" + name.upper()] = str(normalized)
     with log.open("w") as output:
         result = subprocess.run(
             ["swift", "test", "--package-path", str(Path(__file__).resolve().parent),

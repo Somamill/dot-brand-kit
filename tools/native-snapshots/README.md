@@ -29,3 +29,9 @@ just snapshot-result /path/to/Tests.xcresult 'LibraryVisualTests/testCapture()' 
 
 Run the focused test once per device and keep the result bundles separate. The
 comparison rejects a missing attachment or multiple matching attachments.
+
+When a portrait capture includes transient simulator UI above the app content,
+set `DOT_SNAPSHOT_IGNORE_TOP` to the reviewed height of that status-bar region in
+pixels (1–200). The comparator masks the same rows in both files with libvips.
+Keep a clean reference with those rows masked, use the same setting for both
+runs, and leave the app content below the mask in the comparison.
