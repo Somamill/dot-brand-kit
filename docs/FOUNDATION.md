@@ -50,3 +50,5 @@ Research checked 2026-11-20:
 - Accessibility and adaptive appearance. [WCAG 2.2](https://www.w3.org/TR/WCAG22/), [Apple HIG Color](https://developer.apple.com/design/human-interface-guidelines/color).
 - Contrast and reading performance, plus limits of broad color-psychology claims. [Hall and Hanna](https://doi.org/10.1080/01449290410001669932), [Elliot and Maier](https://doi.org/10.1146/annurev-psych-010213-115035).
 - Product references for a recognizable brand accent and neutral, high-contrast working surfaces. [Spotify design history](https://newsroom.spotify.com/2026-04-23/spotify-design-history/), [Linear UI redesign](https://linear.app/now/how-we-redesigned-the-linear-ui).
+
+Web controls consume the canonical interaction target and focus width exported in foundation/tokens.css, with safe defaults for older vendored tokens. The web minimum applies in both logical axes; verify actual browser geometry and keyboard focus when changing these roles.

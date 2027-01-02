@@ -1,5 +1,6 @@
 """Build and validate independent dot foundations and product profiles."""
 import json
+import math
 import re
 import sys
 from pathlib import Path
@@ -46,6 +47,13 @@ for group in ('spacing', 'radius'):
 for key, value in tokens['typography'].items():
     unit = 'px' if key.endswith('Size') else ''
     css.append(f'  --dot-{key}: {value}{unit};')
+# Web controls must use the exact same canonical interaction dimensions.
+for key, minimum in (('minTarget', 44), ('focusWidth', 2)):
+    value = tokens['interaction'][key]
+    if (isinstance(value, bool) or not isinstance(value, (int, float))
+            or not math.isfinite(value) or value < minimum):
+        raise ValueError(f'Invalid web interaction {key}: minimum {minimum}')
+    css.append(f'  --dot-{key}: {value}px;')
 css.append('}')
 swift = ['// Generated from foundation/tokens.json.', 'public enum DotMetrics {']
 for key, value in tokens['spacing'].items():

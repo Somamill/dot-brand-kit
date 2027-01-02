@@ -35,4 +35,6 @@
   --dot-bodyWeight: 400;
   --dot-headingWeight: 650;
   --dot-buttonWeight: 600;
+  --dot-minTarget: 44px;
+  --dot-focusWidth: 2px;
 }
