@@ -45,3 +45,11 @@ commands. Record observed tool outcomes through the supported wrapper or explici
 allowlisted receipt path. Never upload raw logs, arguments, credentials, private
 code or personal paths. Report pending publication or missing instrumentation.
 No Actions workflow, webhook, additional credential scope or poller is authorized.
+
+## Product-engine backlog and agent handoff
+
+For planned improvements, read [the detailed engine roadmap](docs/PRODUCT_ENGINE_ROADMAP.md) and [LLM implementation handoff](docs/LLM_PRODUCT_HANDOFF.md). They supplement existing requirements; do not treat proposals as shipped behavior or release authorization.
+
+## Premium interface acceptance
+
+For app UI work read [Premium interface art direction](docs/PREMIUM_INTERFACE_ART_DIRECTION.md) and [concept studies](docs/PREMIUM_UI_CONCEPTS.html); concepts are not released screenshots. Implement native actual screens and retain explicit gates before claiming a finished design.
