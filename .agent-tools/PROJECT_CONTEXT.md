@@ -12,7 +12,7 @@ foundation/tokens.json; foundation/credits.json; docs/CREDITS.md; products/*.jso
 
 ## Tools and checks
 
-Dependency-free Python token/manifest build and validators; policy sync tests. Run python3 scripts/foundation.py --check, python3 scripts/build.py, python3 kit/check.py and python3 tests/test_policy_sync.py. For task-specific tool choice, verify current availability/configuration using the shared tool map. Record the actual checks and rendered evidence in the task PR; this context file alone is not test evidence.
+Dependency-free Python token/manifest build and validators; policy sync tests. Run python3 scripts/foundation.py --check, python3 scripts/build.py, python3 kit/check.py and python3 tests/test_policy_sync.py. The 2.x foundation generator checks shared body, muted and default accent contrast before writing assets, validates border colors and numeric CSS/Swift metrics before export, and preserves the 44-point minimum native target floor; run python3 tests/test_foundation.py. Android’s separate 48-dp target still requires consumer evidence. For task-specific tool choice, verify current availability/configuration using the shared tool map. Record the actual checks and rendered evidence in the task PR; this context file alone is not test evidence.
 
 ## Localization readiness
 

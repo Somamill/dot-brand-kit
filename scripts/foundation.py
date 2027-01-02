@@ -1,13 +1,59 @@
 """Build and validate independent dot foundations and product profiles."""
 import json
+import math
 import re
 import sys
 from pathlib import Path
 
-from palette import validate_palette
+from palette import HEX, contrast, validate_palette
 
 root = Path(__file__).resolve().parents[1]
 tokens = json.loads((root / 'foundation/tokens.json').read_text())
+# The generic 2.x roles are consumed before any product accent overrides.
+# Validate them before writing outputs; the legacy 1.x checker is separate.
+for theme in ('light', 'dark'):
+    palette = tokens['colors'][theme]
+    roles = {key: palette[key] for key in ('background', 'surface', 'text', 'secondaryText', 'border')}
+    roles.update({key: tokens['colors'][key][theme] for key in ('accent', 'onAccent')})
+    for key, color in roles.items():
+        if not isinstance(color, str) or not HEX.fullmatch(color):
+            raise ValueError(f'invalid foundation {theme} {key} color')
+    for foreground in ('text', 'secondaryText', 'accent'):
+        for background in ('background', 'surface'):
+            if contrast(roles[foreground], roles[background]) < 4.5:
+                raise ValueError(f'foundation {theme} {foreground} on {background} fails 4.5:1 contrast')
+    if contrast(roles['accent'], roles['onAccent']) < 4.5:
+        raise ValueError(f'foundation {theme} accent action foreground fails 4.5:1 contrast')
+# Every numeric metric emitted to CSS or Swift must be a usable number.
+# Python treats bool as int and json.loads accepts NaN/Infinity, so ordinary
+# isinstance checks are insufficient. Fail before touching any output.
+def validate_number(group, key, value, *, minimum=0, maximum=None, strict=False):
+    valid = type(value) in (int, float)
+    if valid:
+        try:
+            valid = math.isfinite(value)
+        except OverflowError:
+            valid = False
+    if valid:
+        valid = (value > minimum if strict else value >= minimum)
+        valid = valid and (maximum is None or value <= maximum)
+    if not valid:
+        raise ValueError(f'invalid foundation {group} {key} metric')
+
+
+for group in ('spacing', 'radius'):
+    for key, value in tokens[group].items():
+        validate_number(group, key, value)
+for key, value in tokens['typography'].items():
+    if key.endswith('Size') or key == 'lineHeight':
+        validate_number('typography', key, value, strict=True)
+    elif key.endswith('Weight'):
+        validate_number('typography', key, value, minimum=1, maximum=1000)
+
+minimum_target = tokens['interaction']['minTarget']
+if type(minimum_target) is not int or minimum_target < 44:
+    raise ValueError('foundation minTarget must be an integer of at least 44')
+
 registry = {}
 seen = set()
 for path in sorted((root / 'products').glob('*.json')):

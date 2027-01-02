@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Reject low-contrast shared 2.x foundation roles and undersized native touch targets before generating assets.
+
 - Define gestures for navigation, sheet dismissal, row actions and editing surfaces, with accessible alternatives and platform checks.
 
 - Require top-level Home or Library re-selection to return to the root and scroll to the top.
