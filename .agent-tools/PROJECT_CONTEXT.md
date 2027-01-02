@@ -8,11 +8,11 @@ Canonical dot. identity and shared agent/release requirements; no standalone app
 
 ## Actual design/context sources
 
-foundation/tokens.json; foundation/credits.json; docs/CREDITS.md; products/*.json; docs/FOUNDATION.md; docs/CONTROLS.md; kit/guidelines/copy.md; Sources/DotFoundation/DotControls.swift; kit/tokens.json; kit/guidelines; docs/MULTI_REPO.md; docs/APP_STORE_PLAYBOOK.md; docs/AGENT_DEVELOPMENT.md; docs/README_PRESENTATION.md; foundation/social/
+foundation/tokens.json; foundation/credits.json; docs/CREDITS.md; products/*.json; docs/FOUNDATION.md; docs/CONTROLS.md; kit/guidelines/copy.md; Sources/DotFoundation/DotControls.swift; kit/tokens.json; kit/guidelines; docs/MULTI_REPO.md; docs/APP_STORE_PLAYBOOK.md; docs/AGENT_DEVELOPMENT.md; docs/README_PRESENTATION.md; foundation/social/; docs/TEST_AD_REMOVAL.md; commerce/ad-removal-manifest.json; commerce/test-ad-removal.cjs; commerce/test-ad-removal-vectors.json
 
 ## Tools and checks
 
-Dependency-free Python token/manifest build and validators; policy sync tests. Run python3 scripts/foundation.py --check, python3 scripts/build.py, python3 kit/check.py and python3 tests/test_policy_sync.py. For task-specific tool choice, verify current availability/configuration using the shared tool map. Record the actual checks and rendered evidence in the task PR; this context file alone is not test evidence.
+Dependency-free Python token/manifest build and validators; policy sync tests. Run python3 scripts/foundation.py --check, python3 scripts/build.py, python3 kit/check.py and python3 tests/test_policy_sync.py. Test-only commerce policy: node --test tests/test_ad_removal.cjs; this reference and golden vectors do not grant permission to add native production SDKs or purchases. For task-specific tool choice, verify current availability/configuration using the shared tool map. Record the actual checks and rendered evidence in the task PR; this context file alone is not test evidence.
 
 ## Localization readiness
 

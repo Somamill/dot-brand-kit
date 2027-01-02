@@ -1,6 +1,6 @@
 # dot. suite roadmap
 
-Updated 6 December 2026. This is the shared delivery order. Each app keeps its own release schedule, issue tracker and testing evidence. Start with the app's `PRODUCT_FLOW.md` and the [cross-platform standard](CROSS_PLATFORM_STANDARD.md). Link work back to this roadmap in the implementing pull request.
+Updated 1 January 2027. This is the shared delivery order. Each app keeps its own release schedule, issue tracker and testing evidence. Start with the app's `PRODUCT_FLOW.md` and the [cross-platform standard](CROSS_PLATFORM_STANDARD.md). Link work back to this roadmap in the implementing pull request.
 
 ## Now — improve the first useful task
 
@@ -19,7 +19,9 @@ Close verified localization and accessibility gaps as part of these tasks. Start
 
 Kotoba Atlas supplies data to multiple apps. Before adopting a new pack, reproduce the reported German and English glosses in the downloadable artifact and check an actual consumer lookup. Track compressed and installed size alongside cold lookup time. [Atlas development roadmap](https://github.com/Somamill/kotoba-atlas#development-roadmap)
 
-## Next — one purchase pilot and one ads prototype
+## Next — one purchase pilot and one test-only ads foundation
+
+The [shared test ad-removal contract](TEST_AD_REMOVAL.md) provides executable policy, mock lifecycle and golden vectors for proposed Store variants. Candidate implementation can proceed in separate app test drafts, with the sovo Android and inei Apple pilots first. The owner requested a JPY 999 one-time removal target per suitable app; the actual localized Store price point remains unverified. **Yume and Shinkoiwa stay ad-free with no removal product.** POBUMO is held pending verified installed Store identity and age/audience eligibility. Direct, portable, web and BOOX remain ad-free. None of these plans authorizes real SDKs, publisher IDs, live products, payments, accounts or release.
 
 ### inei. Pro on Apple
 
