@@ -68,3 +68,7 @@ Use [STORE_LISTING_DESIGN_STANDARD.md](STORE_LISTING_DESIGN_STANDARD.md) before 
 ## Premium native-interface acceptance extension
 
 Use [Premium interface art direction](PREMIUM_INTERFACE_ART_DIRECTION.md) and [the original eight-screen concept board](PREMIUM_UI_CONCEPTS.html) in BK-01–06 and owning application screen refinement. Research, original composition, design/polish acceptance and exact native tests are specified. No changes to shipping token semantics, user data, release or Store state.
+
+## Android native product development and Play readiness
+
+Use [ANDROID_PRODUCT_ROADMAP.md](ANDROID_PRODUCT_ROADMAP.md) for the prioritized Android-native workflow, Material 3/adaptive/accessibility, actual runtime performance, current target API dates, signed bundle and Play checklist, user privacy/localization and test-only monetization. It supplements the existing task IDs without changing scope or release authority. Never claim Android parity from a host compile or an unsigned artifact.
