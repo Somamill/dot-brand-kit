@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">yume. mark — a moon above a film frame</title>
+  <rect x="0" y="0" width="256" height="256" rx="58" fill="#166D67"/>
+  <path d="M57 77h142v102H57z" fill="none" stroke="#8CE0CE" stroke-width="9" stroke-linejoin="round" transform="rotate(-8 128 128)"/>
+  <rect x="48" y="82" width="160" height="110" rx="22" fill="#FAF8F4"/>
+  <path d="M63 173l48-43 28 25 20-16 34 34v3H63z" fill="#166D67"/>
+  <path d="M152 102a16 16 0 1 0 18 22a17 17 0 0 1-18-22z" fill="#166D67"/>
+  <circle cx="201" cy="207" r="9" fill="#8CE0CE"/>
+</svg>

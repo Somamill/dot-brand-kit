@@ -143,5 +143,24 @@
     },
     "displayIcon": "products/icons/sovo.webp",
     "summary": "Audiobook player for local libraries"
+  },
+  "yume": {
+    "name": "yume.",
+    "repository": "Somamill/yume",
+    "scope": ".",
+    "kind": "app",
+    "platforms": [
+      "ios",
+      "ipados"
+    ],
+    "accent": {
+      "light": "#166D67",
+      "dark": "#8CE0CE"
+    },
+    "mark": "products/yume.svg",
+    "publicLinks": {
+      "Project preview": "https://apps.miller-max.com/#yume"
+    },
+    "summary": "Photo films for iPhone and iPad \u00b7 In development"
   }
 }
