@@ -38,3 +38,8 @@ product identity and platform checks.
 Release preflight can use the App Store Compliance scanner where its platform
 coverage applies. The release playbook still governs native evidence and
 submission.
+
+
+## Glance surface contract
+
+`docs/WIDGET_CONTRACT.md` describes generic private glance state, explicit actions, host-specific proof and honest unavailable scope. `fixtures/widget-evidence.json` is synthetic candidate evidence validated by `scripts/check_widgets.py` and `tests/test_widgets.py`; not runtime state or a native proof. Public candidate references only. Shared guidance is outside vendored token exports and does not force rollout/version changes; consumers own native implementation and evidence.

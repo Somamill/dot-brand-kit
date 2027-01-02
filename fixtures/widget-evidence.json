@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "edition": "synthetic-local-reader",
+  "platform": "android",
+  "surface": "native_system",
+  "status": "candidate",
+  "privacy": "generic_only",
+  "refresh": "event_driven",
+  "states": {
+    "empty": {
+      "labelKey": "widget.openLibrary",
+      "display": [
+        "appIdentity",
+        "actionLabel"
+      ],
+      "primaryAction": "open_library",
+      "explicitTap": true,
+      "resolveAtExecution": true
+    },
+    "stale": {
+      "labelKey": "widget.openLibrary",
+      "display": [
+        "appIdentity",
+        "actionLabel"
+      ],
+      "primaryAction": "open_library",
+      "explicitTap": true,
+      "resolveAtExecution": true
+    },
+    "ready": {
+      "labelKey": "widget.continueReading",
+      "display": [
+        "appIdentity",
+        "actionLabel"
+      ],
+      "primaryAction": "resume_in_app",
+      "explicitTap": true,
+      "resolveAtExecution": true
+    }
+  },
+  "evidence": {
+    "source": "verified",
+    "hostBuild": "missing",
+    "hostLifecycle": "missing",
+    "accessibility": "missing",
+    "localization": "missing"
+  },
+  "layout": {
+    "compact": true,
+    "expanded": false
+  },
+  "locales": [
+    "en"
+  ],
+  "receipts": {
+    "source": "synthetic-fixture-contract"
+  }
+}

@@ -13,6 +13,8 @@ Approved direction for future work. Applies to registered dot. products on every
 
 Use the shared [Home and Library re-selection rule](ROOT_NAVIGATION.md) across platforms.
 
+For native widgets and in-app return shortcuts, use the [v1 glance surface contract](WIDGET_CONTRACT.md). Treat widget availability and verification per owning edition; do not equate browser or in-app cards with native OS widgets.
+
 ## Account sign-in
 
 - Offer **Sign in with Apple and Sign in with Google** on each supported Apple and Android edition as part of the standard account experience. Preserve local tasks and existing data when a user skips account setup, cancels authentication, signs out or loses network access. Show sign-in when users choose a connected feature. Do not add identity collection for features that have no account need.
