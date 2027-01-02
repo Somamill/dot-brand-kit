@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 1,
+  "policy": "dot-test-ad-removal",
+  "defaultMode": "disabled",
+  "liveEnabled": false,
+  "price": {
+    "currency": "JPY",
+    "amount": 1000,
+    "kind": "target_only",
+    "storePriceVerified": false
+  },
+  "variants": {
+    "sovo.apple": {
+      "app": "sovo",
+      "store": "apple",
+      "bundleId": "io.github.somamill.listen.mobile",
+      "productId": "io.github.somamill.listen.mobile.removeads.lifetime",
+      "purchaseType": "non_consumable",
+      "targetPriceJPY": 1000,
+      "placement": "library_idle",
+      "devices": [
+        "phone",
+        "tablet",
+        "mac"
+      ],
+      "status": "test_candidate",
+      "liveEnabled": false,
+      "draftTarget": {
+        "expectedStatus": "registered_draft",
+        "territory": "JPN",
+        "currency": "JPY",
+        "amount": 1000,
+        "benefitApproved": false
+      }
+    },
+    "sovo.android": {
+      "app": "sovo",
+      "store": "google_play",
+      "bundleId": "dev.sovo.player",
+      "productId": "dev.sovo.player.removeads.lifetime",
+      "purchaseType": "non_consumable",
+      "targetPriceJPY": 1000,
+      "placement": "library_idle",
+      "devices": [
+        "phone"
+      ],
+      "status": "test_candidate",
+      "liveEnabled": false
+    },
+    "dict.apple": {
+      "app": "dict",
+      "store": "apple",
+      "bundleId": "app.dot.dict",
+      "productId": "app.dot.dict.removeads.lifetime",
+      "purchaseType": "non_consumable",
+      "targetPriceJPY": 1000,
+      "placement": "settings_idle",
+      "devices": [
+        "phone",
+        "tablet",
+        "mac"
+      ],
+      "status": "test_candidate",
+      "liveEnabled": false,
+      "draftTarget": {
+        "expectedStatus": "registered_draft",
+        "territory": "JPN",
+        "currency": "JPY",
+        "amount": 1000,
+        "benefitApproved": false
+      }
+    },
+    "dict.android": {
+      "app": "dict",
+      "store": "google_play",
+      "bundleId": "app.dot.dict",
+      "productId": "app.dot.dict.removeads.lifetime.play",
+      "purchaseType": "non_consumable",
+      "targetPriceJPY": 1000,
+      "placement": "settings_idle",
+      "devices": [
+        "phone",
+        "tablet"
+      ],
+      "status": "test_candidate",
+      "liveEnabled": false
+    },
+    "narai.apple": {
+      "app": "narai",
+      "store": "apple",
+      "bundleId": "com.somamill.immersed",
+      "productId": "com.somamill.immersed.removeads.lifetime",
+      "purchaseType": "non_consumable",
+      "targetPriceJPY": 1000,
+      "placement": "library_idle",
+      "devices": [
+        "phone",
+        "tablet",
+        "mac"
+      ],
+      "status": "test_candidate",
+      "liveEnabled": false,
+      "draftTarget": {
+        "expectedStatus": "registered_draft",
+        "territory": "JPN",
+        "currency": "JPY",
+        "amount": 1000,
+        "benefitApproved": false
+      }
+    },
+    "narai.android": {
+      "app": "narai",
+      "store": "google_play",
+      "bundleId": "com.somamill.immersed",
+      "productId": "com.somamill.immersed.removeads.lifetime.play",
+      "purchaseType": "non_consumable",
+      "targetPriceJPY": 1000,
+      "placement": "library_idle",
+      "devices": [
+        "phone",
+        "tablet"
+      ],
+      "status": "test_candidate",
+      "liveEnabled": false
+    },
+    "inei.apple": {
+      "app": "inei",
+      "store": "apple",
+      "bundleId": "com.somamill.inei",
+      "productId": "com.somamill.inei.removeads.lifetime",
+      "purchaseType": "non_consumable",
+      "targetPriceJPY": 1000,
+      "placement": "library_idle",
+      "devices": [
+        "phone",
+        "tablet"
+      ],
+      "status": "test_candidate",
+      "liveEnabled": false,
+      "draftTarget": {
+        "expectedStatus": "registered_draft",
+        "territory": "JPN",
+        "currency": "JPY",
+        "amount": 1000,
+        "benefitApproved": false
+      }
+    },
+    "inei.android": {
+      "app": "inei",
+      "store": "google_play",
+      "bundleId": "app.dot.inei",
+      "productId": "app.dot.inei.removeads.lifetime",
+      "purchaseType": "non_consumable",
+      "targetPriceJPY": 1000,
+      "placement": "library_idle",
+      "devices": [
+        "phone",
+        "tablet"
+      ],
+      "status": "test_candidate",
+      "liveEnabled": false
+    },
+    "yomiba.apple": {
+      "app": "yomiba",
+      "store": "apple",
+      "bundleId": "io.github.somamill.read.mobile",
+      "productId": "io.github.somamill.read.mobile.removeads.lifetime",
+      "purchaseType": "non_consumable",
+      "targetPriceJPY": 1000,
+      "placement": "library_idle",
+      "devices": [
+        "phone",
+        "tablet"
+      ],
+      "status": "test_candidate",
+      "liveEnabled": false,
+      "draftTarget": {
+        "expectedStatus": "registered_draft",
+        "territory": "JPN",
+        "currency": "JPY",
+        "amount": 1000,
+        "benefitApproved": false
+      }
+    },
+    "yomiba.android": {
+      "app": "yomiba",
+      "store": "google_play",
+      "bundleId": "io.github.somamill.read.mobile",
+      "productId": "io.github.somamill.read.mobile.removeads.lifetime.play",
+      "purchaseType": "non_consumable",
+      "targetPriceJPY": 1000,
+      "placement": "library_idle",
+      "devices": [
+        "phone",
+        "tablet"
+      ],
+      "status": "test_candidate",
+      "liveEnabled": false
+    },
+    "aki.apple": {
+      "app": "aki",
+      "store": "apple",
+      "bundleId": "com.somamill.clean",
+      "productId": "com.somamill.clean.removeads.lifetime",
+      "purchaseType": "non_consumable",
+      "targetPriceJPY": 1000,
+      "placement": "settings_idle",
+      "devices": [
+        "mac"
+      ],
+      "status": "test_candidate",
+      "liveEnabled": false,
+      "draftTarget": {
+        "expectedStatus": "registered_draft",
+        "territory": "JPN",
+        "currency": "JPY",
+        "amount": 1000,
+        "benefitApproved": false
+      }
+    },
+    "yume": {
+      "app": "yume",
+      "status": "excluded",
+      "reason": "Owner explicitly wants the film creator ad-free.",
+      "liveEnabled": false
+    },
+    "shinkoiwa": {
+      "app": "shinkoiwa",
+      "status": "excluded",
+      "reason": "Owner explicitly wants the game ad-free.",
+      "liveEnabled": false
+    },
+    "pobumo": {
+      "app": "pobumo",
+      "status": "hold",
+      "reason": "Installed Store identity and audience eligibility have not been verified; no product or placement authorized.",
+      "liveEnabled": false
+    },
+    "yomiba.mac": {
+      "app": "yomiba",
+      "status": "hold",
+      "reason": "Native desktop Store identity and entitlement scope must be verified; direct app stays ad-free.",
+      "liveEnabled": false
+    },
+    "aki.android": {
+      "app": "aki",
+      "status": "hold",
+      "reason": "Portable preview only; no approved Android Store target.",
+      "liveEnabled": false
+    },
+    "community": {
+      "app": "community",
+      "status": "excluded",
+      "reason": "Direct, portable, web, and community editions are outside the Store-only pilot.",
+      "liveEnabled": false
+    },
+    "support_tools": {
+      "app": "support_tools",
+      "status": "excluded",
+      "reason": "Support, dictionary data, developer tools and design repositories are not ad-bearing apps.",
+      "liveEnabled": false
+    }
+  }
+}
