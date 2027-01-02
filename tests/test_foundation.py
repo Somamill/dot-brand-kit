@@ -60,6 +60,30 @@ class FoundationTests(unittest.TestCase):
         self.mutate(lambda t: t['colors']['accent'].update(light=t['colors']['onAccent']['light']))
         self.reject('light accent')
 
+    def test_border_invalid_color(self):
+        self.mutate(lambda t: t['colors']['light'].update(border='not-a-color'))
+        self.reject('light border')
+
+    def test_spacing_must_be_nonnegative(self):
+        self.mutate(lambda t: t['spacing'].update(xs=-4))
+        self.reject('spacing xs')
+
+    def test_radius_must_be_finite(self):
+        self.mutate(lambda t: t['radius'].update(control=float('nan')))
+        self.reject('radius control')
+
+    def test_typography_size_rejects_boolean(self):
+        self.mutate(lambda t: t['typography'].update(bodySize=True))
+        self.reject('typography bodySize')
+
+    def test_line_height_must_be_positive(self):
+        self.mutate(lambda t: t['typography'].update(lineHeight=0))
+        self.reject('typography lineHeight')
+
+    def test_font_weight_must_be_in_css_range(self):
+        self.mutate(lambda t: t['typography'].update(headingWeight=1200))
+        self.reject('typography headingWeight')
+
     def test_shared_native_hit_target_floor(self):
         self.mutate(lambda t: t['interaction'].update(minTarget=20))
         self.reject('minTarget')
