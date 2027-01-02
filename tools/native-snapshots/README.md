@@ -16,3 +16,16 @@ just --justfile /path/to/dot-brand-kit/justfile snapshot \
 Use the same capture bounds and fixed test data. When comparing a full screenshot, normalize moving UI such as the status bar in the app's QA harness. Review intentional differences before replacing the reference. Compare native layout and appearance here, and use the app's normal XCTest assertions and device checks for interaction, accessibility and motion.
 
 Requirements are Xcode's Swift toolchain, Just, Python 3 and the Mac Development Tools Project Storage launcher. Run the recipe locally. It does not enable hosted workflows or require an external screenshot service.
+
+## Compare an XCTest attachment
+
+Set the screenshot attachment's name and `.keepAlways` lifetime in the UI test.
+Then compare exactly one matching PNG from the result bundle:
+
+```sh
+just snapshot-result /path/to/Tests.xcresult 'LibraryVisualTests/testCapture()' \
+  dot-visual-library /path/to/library.native.png
+```
+
+Run the focused test once per device and keep the result bundles separate. The
+comparison rejects a missing attachment or multiple matching attachments.
