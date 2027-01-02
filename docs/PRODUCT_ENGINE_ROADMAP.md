@@ -60,3 +60,7 @@ Snapshot inspected at the current roadmap branch; all items are **planned or exi
 
 ### Execute exactly one item
 Read AGENTS and handoff, select highest unblocked task ID, inspect current main and the cited candidate, reproduce gap and record baseline. Implement only that task on an isolated branch; run identified tests, capture real native evidence or explicit blocker, and update the task's evidence (source SHA, commands/results, exact target, remaining gate) in the same focused PR. Push with normal non-force Git history, verify remote head and linked PR. No merge, release, CI or commerce activation.
+
+## Store listing design and creative evidence
+
+Use [STORE_LISTING_DESIGN_STANDARD.md](STORE_LISTING_DESIGN_STANDARD.md) before preparing listing assets or an app-specific marketing handoff. It includes dated Apple requirements, four gallery studies, editable native screenshot layout, localized metadata/creative QA and an evidence-bound PPO proposal. Existing BK-01–06 remain unchanged; listing production is an independent app-owned task with real build/capture evidence, never release authorization.
