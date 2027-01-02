@@ -64,3 +64,7 @@ Read AGENTS and handoff, select highest unblocked task ID, inspect current main 
 ## Store listing design and creative evidence
 
 Use [STORE_LISTING_DESIGN_STANDARD.md](STORE_LISTING_DESIGN_STANDARD.md) before preparing listing assets or an app-specific marketing handoff. It includes dated Apple requirements, four gallery studies, editable native screenshot layout, localized metadata/creative QA and an evidence-bound PPO proposal. Existing BK-01–06 remain unchanged; listing production is an independent app-owned task with real build/capture evidence, never release authorization.
+
+## Premium native-interface acceptance extension
+
+Use [Premium interface art direction](PREMIUM_INTERFACE_ART_DIRECTION.md) and [the original eight-screen concept board](PREMIUM_UI_CONCEPTS.html) in BK-01–06 and owning application screen refinement. Research, original composition, design/polish acceptance and exact native tests are specified. No changes to shipping token semantics, user data, release or Store state.
