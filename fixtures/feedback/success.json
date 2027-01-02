@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "preferences": {
+    "reduceMotion": false,
+    "haptics": true,
+    "sound": true,
+    "quiet": false,
+    "foreground": true
+  },
+  "events": [
+    {
+      "kind": "begin",
+      "id": "fixture-1"
+    },
+    {
+      "kind": "terminal",
+      "id": "fixture-1",
+      "outcome": "succeeded"
+    },
+    {
+      "kind": "feedback",
+      "id": "fixture-1",
+      "outcome": "succeeded",
+      "visual": true,
+      "accessible": true,
+      "motion": true,
+      "haptic": true,
+      "sound": false
+    }
+  ]
+}

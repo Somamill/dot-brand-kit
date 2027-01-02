@@ -44,3 +44,7 @@ Review upstream documentation or code at a pinned revision when adapting a patte
 - Before a material onboarding, retention, pricing or Store presentation change, refresh the evidence from current official platform documentation, primary research and comparable products in relevant storefronts. Revisit at least one peer-reviewed source and one current primary product or repository source. Check the release date or revision, compare with observed dot. behavior and capture the chosen evidence in the product brief. Record the source URL, checked date, applicable platform and decision with one limitation. Keep this check local and agent-triggered. GitHub Actions stays off.
 
 Evidence baseline reviewed 1 December 2026. Use current first-party and research sources whenever a claim, policy or comparison may have changed.
+
+## Completion feedback
+
+Use the [rewarding interaction contract](FEEDBACK.md) for the success boundary, quiet alternatives and local negative-case tests of the chosen signature.
